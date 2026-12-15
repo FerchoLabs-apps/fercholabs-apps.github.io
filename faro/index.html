@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="Faro es una isla flotante de productividad para Windows 10 y 11: música, capturas, traducción, enfoque, notas y mucho más, siempre a mano y sin estorbar.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Faro — Tu espacio, siempre a mano">
+  <meta property="og:description" content="Una isla flotante, ligera y adaptable para trabajar mejor en Windows.">
+  <meta property="og:url" content="https://fercholabs-apps.github.io/faro/">
+  <meta property="og:image" content="https://fercholabs-apps.github.io/faro/img/og-icon.jpg?v=2">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="Icono de Faro: la letra f convertida en un faro blanco y rojo con la luz encendida">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://fercholabs-apps.github.io/faro/img/og-icon.jpg?v=2">
+  <link rel="canonical" href="https://fercholabs-apps.github.io/faro/">
+  <title>Faro — Tu espacio, siempre a mano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&amp;text=aro&amp;display=swap" rel="stylesheet">
+  <link rel="icon" href="img/favicon.ico?v=2">
+  <link rel="apple-touch-icon" href="img/icono-faro.png">
+  <script>
+    (() => {
+      let theme;
+      try {
+        theme = localStorage.getItem("faro-theme");
+      } catch {
+        // El navegador puede bloquear el almacenamiento local.
+      }
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]').content =
+        theme === "dark" ? "#161e2e" : "#f7f6f2";
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=funciones">
+  <script defer src="app.js?v=funciones"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Faro, ir al inicio">
+        <img src="img/icono-faro.png" alt="" class="brand-mark" width="37" height="37">
+        <span>Faro</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#funciones">Funciones</a>
+        <a href="#mascotas">Mascotas</a>
+        <a href="#privacidad">Privacidad</a>
+        <a href="#ediciones">Store o Pro</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Activar tema oscuro" title="Cambiar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.7 15.7A9 9 0 0 1 8.3 3.3 9 9 0 1 0 20.7 15.7Z"/></svg>
+        </button>
+        <a class="header-download" href="#descargar">Descargar Faro</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero section" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="faro-logo-card">
+<svg class="faro-logo-svg" viewBox="110 -10 480 300" role="img" aria-label="Faro" width="480" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mar-web" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22304b"/><stop offset="1" stop-color="#161e2e"/></linearGradient>
+    <clipPath id="ffaro-web"><path d="M154 226 L170 106 C176 61 200 36 238 36 C262 36 278 48 280 68 L254 72 C253 63 247 60 238 60 C212 60 196.5 74 200 106 L212 226 Z"/></clipPath>
+  </defs>
+  <g fill="#fff7ed" class="faro-stars">
+    <circle cx="70" cy="90" r="1.6"/><circle cx="118" cy="150" r="1.2"/><circle cx="330" cy="36" r="1.4"/>
+    <circle cx="430" cy="62" r="1.8"/><circle cx="560" cy="84" r="1.4"/><circle cx="626" cy="140" r="1.6"/><circle cx="48" cy="196" r="1.2"/>
+    <circle cx="-20" cy="40" r="1.4"/><circle cx="700" cy="10" r="1.3"/><circle cx="20" cy="-10" r="1.2"/>
+  </g>
+  <g class="faro-beam">
+    <polygon points="267,72 1600,-121 1600,265" fill="#ffd580" opacity=".16"/>
+    <polygon points="267,72 1600,-24 1600,168" fill="#ffd580" opacity=".24"/>
+  </g>
+  <path d="M-850 236 Q-807.5 226 -765 236 T-680 236 T-595 236 T-510 236 T-425 236 T-340 236 T-255 236 T-170 236 T-85 236 T0 236 T85 236 T170 236 T255 236 T340 236 T425 236 T510 236 T595 236 T680 236 T765 236 T850 236 T935 236 T1020 236 T1105 236 T1190 236 T1275 236 T1360 236 T1445 236 T1530 236 V300 H-850Z" fill="#1c2940"/>
+  <path d="M-850 252 Q-800 243 -750 252 T-650 252 T-550 252 T-450 252 T-350 252 T-250 252 T-150 252 T-50 252 T50 252 T150 252 T250 252 T350 252 T450 252 T550 252 T650 252 T750 252 T850 252 T950 252 T1050 252 T1150 252 T1250 252 T1350 252 T1450 252 V300 H-850Z" fill="url(#mar-web)"/>
+  <circle class="faro-halo" cx="267" cy="72" r="27" fill="#ffd580" opacity=".4"/>
+  <g clip-path="url(#ffaro-web)">
+    <rect x="140" y="30" width="150" height="200" fill="#d62441"/>
+    <rect x="140" y="136" width="150" height="26" fill="#fff7ed"/>
+    <rect x="140" y="188" width="150" height="40" fill="#fff7ed"/>
+    <rect x="140" y="142" width="150" height="6" fill="#d9cfc4"/>
+    <polygon points="190,130 204,130 216,228 197,228" fill="#161e2e" opacity=".13"/>
+    <path d="M176 216 v-12 a7 7 0 0 1 14 0 v12z" fill="#161e2e"/>
+  </g>
+  <rect x="142" y="129" width="84" height="14" rx="5" fill="#d62441"/>
+  <rect x="146" y="213" width="74" height="15" rx="5" fill="#d62441"/>
+  <circle cx="267" cy="72" r="19" fill="#d62441"/>
+  <circle cx="267" cy="72" r="13" fill="#ffd580"/>
+  <circle cx="267" cy="72" r="6" fill="#fff7ed"/>
+  <text x="226" y="228" font-size="196" fill="#fff7ed" letter-spacing="-3" font-family="Fraunces, Georgia, serif" font-weight="700">aro</text>
+</svg>
+          </div>
+          <p class="hero-label">Isla de productividad para Windows 10 y 11</p>
+          <h1 id="hero-title">Tu espacio, <span>siempre a mano.</span></h1>
+          <p class="hero-lead">Faro reúne lo que necesitas en una isla flotante que se adapta a tu trabajo. Música, capturas, traducción, enfoque y pequeños recordatorios, a un gesto de distancia.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#descargar">Descargar Faro <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="button button-text" href="#todas-las-funciones">Ver todas las funciones</a>
+            <button class="button button-text share-button" type="button" data-share>Compartir</button>
+          </div>
+          <p class="hero-note">Disponible en español e inglés</p>
+          <p class="visually-hidden" id="share-status" role="status"></p>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-topline"><span>Así se ve Faro en tu escritorio</span><span class="visual-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <figure class="image-slot hero-image" data-image="img/hero-isla.png" aria-label="Captura principal de Faro">
+            <div class="image-fallback"><span class="placeholder-glyph" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="17" width="56" height="45" rx="7"/><path d="M12 49 27 36l11 10 9-7 21 18M53 29h.1"/></svg></span><span>Tu captura principal aquí</span><code>img/hero-isla.png</code></div>
+          </figure>
+          <div class="visual-caption"><span>Una isla. Muchas maneras de trabajar.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-strip" aria-label="Características principales">
+      <div class="container strip-inner">
+        <p><strong>Una presencia discreta.</strong> Cápsula o notch, claro u oscuro: Faro se acomoda a ti.</p>
+        <div class="strip-tags"><span>Modo Fantasma</span><span>Mascotas animadas</span><span>Comandos locales</span></div>
+      </div>
+    </section>
+
+    <section class="section modules-section" id="funciones" aria-labelledby="modules-title">
+      <div class="container">
+        <div class="section-heading"><div><h2 id="modules-title">Todo lo que necesitas, justo cuando lo necesitas.</h2><p>Explora los módulos de Faro. Cada uno vive en la isla y aparece cuando lo llamas.</p></div><a class="inline-link section-aside" href="#todas-las-funciones">Ver la lista completa</a></div>
+        <div class="module-shell">
+          <div class="module-tabs" role="tablist" aria-label="Módulos de Faro">
+            <button class="module-tab" id="tab-musica" role="tab" aria-selected="true" aria-controls="module-panel" tabindex="0" data-module="musica">Música y letras</button>
+            <button class="module-tab" id="tab-conversor" role="tab" aria-selected="false" aria-controls="module-panel" tabindex="-1" data-module="conversor">Conversor</button>
+            <button class="module-tab" id="tab-captura" role="tab" aria-selected="false" aria-controls="module-panel" tabindex="-1" data-module="captura">Captura y traducción</button>
+            <button class="module-tab" id="tab-enfoque" role="tab" aria-selected="false" aria-controls="module-panel" tabindex="-1" data-module="enfoque">Enfoque</button>
+            <button class="module-tab" id="tab-agua" role="tab" aria-selected="false" aria-controls="module-panel" tabindex="-1" data-module="agua">Agua</button>
+            <button class="module-tab" id="tab-portapapeles" role="tab" aria-selected="false" aria-controls="module-panel" tabindex="-1" data-module="portapapeles">Portapapeles</button>
+            <button class="module-tab" id="tab-notas" role="tab" aria-selected="false" aria-controls="module-panel" tabindex="-1" data-module="notas">Notas y tiempo</button>
+            <button class="module-tab" id="tab-sistema" role="tab" aria-selected="false" aria-controls="module-panel" tabindex="-1" data-module="sistema">Sistema</button>
+          </div>
+          <div class="module-panel" id="module-panel" role="tabpanel" aria-labelledby="tab-musica" tabindex="0">
+            <div class="module-copy"><p class="module-count" id="module-count">01 / 08</p><h3 id="module-title">Tu música también tiene su lugar.</h3><p id="module-description">Controla lo que escuchas sin cambiar de ventana. Sigue la letra sincronizada y deja que el visualizador acompañe el ritmo.</p><ul id="module-points"><li>Spotify, Apple Music, YouTube Music y reproductores locales</li><li>Letras sincronizadas y visualizador en tiempo real</li><li>Volumen con la rueda del mouse sobre la isla</li></ul></div>
+            <figure class="image-slot module-image" data-image="img/modulo-musica.png" aria-label="Captura del módulo Música y Letras"><div class="image-fallback"><span class="placeholder-glyph" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="17" width="56" height="45" rx="7"/><path d="M12 49 27 36l11 10 9-7 21 18M53 29h.1"/></svg></span><span>Captura del módulo</span><code>img/modulo-musica.png</code></div></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features-section" id="todas-las-funciones" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <h2 id="features-title">Todo lo que hace Faro.</h2>
+            <p>La lista completa. Lo marcado con <span class="pro-tag">Pro</span> solo está en Faro Pro; el resto viene en las dos ediciones.</p>
+          </div>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>La isla</h3>
+            <ul>
+              <li>Cápsula flotante o notch pegado al borde, en claro, oscuro o con tu propio color</li>
+              <li>Arrastra archivos encima para convertirlos, firmarlos o guardarlos a mano</li>
+              <li>Modo Fantasma: translúcida y los clics pasan a la ventana de atrás <span class="keys">(<kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>Q</kbd>)</span></li>
+              <li>Se oculta con juegos y apps a pantalla completa, o queda escondida hasta que acercas el cursor</li>
+              <li>Elige monitor, posición, tamaño y qué herramientas se ven</li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Música y sonido</h3>
+            <ul>
+              <li>Rueda del mouse sobre la isla: sube o baja el volumen mientras suena música</li>
+              <li>Controla Spotify, Apple Music, YouTube Music, el navegador y reproductores locales</li>
+              <li>Letra sincronizada en la isla, con «Otra versión» y ajuste si va tarde o pronto</li>
+              <li>Visualizador que se mueve con el sonido e indicador al cambiar el volumen</li>
+              <li>Cambia la salida de audio sin abrir la configuración de Windows</li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Archivos y celular</h3>
+            <ul>
+              <li>Estante: deja archivos en la isla y arrástralos luego adonde los necesites</li>
+              <li>Envía un archivo al celular con un código QR, por tu misma Wi-Fi y sin cables ni nube</li>
+              <li>Aviso con nombre y velocidad de lo que se está descargando</li>
+              <li>Envía archivos de hasta 4 GiB a otra computadora de tu red con Faro Pro <span class="pro-tag">Pro</span></li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Transformar archivos</h3>
+            <ul>
+              <li>PDF a Word, Excel, texto o imágenes, y documentos de Office a PDF</li>
+              <li>Une, divide, gira, reordena, comprime y pon contraseña a tus PDF</li>
+              <li>Convierte imágenes (PNG, JPG, WEBP, ICO), audio y vídeo</li>
+              <li>Recorta audio y vídeo, y sube el volumen de lo que suena bajo</li>
+              <li>Transcribe voz a texto en tu equipo (el modelo se descarga una sola vez)</li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Firma de PDF</h3>
+            <ul>
+              <li>Firma con tu certificado .p12 o .pfx, sin subir el documento</li>
+              <li>Coloca uno o varios sellos donde quieras, arrastrándolos en la página</li>
+              <li>La clave del certificado no se guarda</li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Captura</h3>
+            <ul>
+              <li>Recorta una zona o la pantalla entera <span class="keys">(<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd>)</span></li>
+              <li>Copia el texto de imágenes, vídeos o PDF bloqueados</li>
+              <li>Lee códigos QR y copia el color exacto de un punto <span class="keys">(<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>P</kbd>)</span></li>
+              <li>Escucha en voz alta el texto que capturas</li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Traducción</h3>
+            <ul>
+              <li>Traduce una zona de la pantalla <span class="keys">(<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>)</span> o un texto de hasta 5 000 caracteres</li>
+              <li>Al copiar algo en otro idioma, la isla te ofrece traducirlo</li>
+              <li>Español e inglés sin conexión; portugués, francés, alemán e italiano descargables</li>
+              <li>DeepL o Microsoft con tu propia clave, si la tienes</li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Grabación</h3>
+            <ul>
+              <li>Graba pantalla, cámara, pantalla con cámara o solo voz <span class="keys">(<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>R</kbd>)</span></li>
+              <li>Puntero láser, foco y lápiz para explicar mientras grabas</li>
+              <li>Resalta los clics y baja el sonido del equipo cuando hablas</li>
+              <li>Cuenta atrás, pausa, calidad y fotogramas a elegir</li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Enfoque y bienestar</h3>
+            <ul>
+              <li>Pomodoro con descansos a pantalla completa y pausa si te levantas</li>
+              <li>Minimiza las apps que te distraen durante un foco</li>
+              <li>Recordatorios de agua con registro del día y de la semana</li>
+              <li>Bloquea sitios web mientras dura el foco <span class="pro-tag">Pro</span></li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Tiempo y notas</h3>
+            <ul>
+              <li>Recordatorios escritos como hablas: «llamar a mamá mañana a las 9»</li>
+              <li>Temporizador, cronómetro y calendario</li>
+              <li>Notas rápidas que se guardan solas</li>
+              <li>Clima de tu ciudad junto a la hora</li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Portapapeles y texto</h3>
+            <ul>
+              <li>Historial con buscador de lo que copias, texto e imágenes, y copias fijadas</li>
+              <li>Pega sin formato <span class="keys">(<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>V</kbd>)</span> e ignora las apps que tú digas</li>
+              <li>Cambia mayúsculas, ordena JSON, cuenta palabras y crea códigos QR</li>
+              <li>Barra de comandos: busca acciones y calcula <span class="keys">(<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>K</kbd>)</span></li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Avisos y sistema</h3>
+            <ul>
+              <li>Notificaciones de Windows en la isla, con historial de 7 días</li>
+              <li>CPU, memoria, red y disco de un vistazo</li>
+              <li>Wi-Fi, Bluetooth, tema oscuro, bloquear, suspender, reiniciar o apagar</li>
+              <li>Avisos de cargador, batería baja, Wi-Fi, mayúsculas y auriculares</li>
+              <li>Luz cuando una app usa el micrófono o la cámara, con botón «Silenciar»</li>
+              <li>Batería del mouse, el teclado y los auriculares compatibles <span class="pro-tag">Pro</span></li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Mensajes (Walkie-Talkie)</h3>
+            <ul>
+              <li>Mensajes cifrados entre equipos con Faro Pro, uno a uno o en grupo <span class="pro-tag">Pro</span></li>
+              <li>Funciona por Internet y también por tu red local, aunque falle la conexión <span class="pro-tag">Pro</span></li>
+              <li>Invitas a tus contactos con un código, sin crear cuentas <span class="pro-tag">Pro</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section command-section" aria-labelledby="command-title">
+      <div class="container command-inner"><div><h2 id="command-title">Pídelo, sin perder el hilo.</h2><p>Abre la barra de comandos local con <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>K</kbd>. Busca acciones, resuelve cálculos o escribe un recordatorio como lo dirías normalmente.</p></div><div class="command-demo" aria-label="Ejemplo de la barra de comandos"><div class="command-top"><span class="command-search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4.5 4.5"/></svg></span><span>recordar llamar a mamá a las 15:00</span><kbd>↵</kbd></div><div class="command-result"><span class="result-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v4m8-4v4M4 10h16"/></svg></span><span><strong>Crear recordatorio</strong><small>Hoy · 15:00</small></span></div></div></div>
+    </section>
+
+    <section class="section pets-section" id="mascotas" aria-labelledby="pets-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <h2 id="pets-title">Mascotas que te acompañan.</h2>
+            <p>Elige entre 21 mascotas chibi que reaccionan a tu música, tus pausas, el agua y tus avisos. A veces hasta salen a pasear fuera de la isla.</p>
+          </div>
+        </div>
+        <div class="pet-gallery" role="group" aria-label="Vista previa de las mascotas de Faro">
+          <figure class="pet-tile image-slot" data-image="img/mascotas/mascota-01.png" data-alt="Mascota de Faro">
+            <div class="image-fallback"><span class="pet-silhouette" aria-hidden="true"></span><code>img/mascotas/mascota-01.png</code></div>
+          </figure>
+          <figure class="pet-tile image-slot" data-image="img/mascotas/mascota-02.png" data-alt="Mascota de Faro">
+            <div class="image-fallback"><span class="pet-silhouette" aria-hidden="true"></span><code>img/mascotas/mascota-02.png</code></div>
+          </figure>
+          <figure class="pet-tile image-slot" data-image="img/mascotas/mascota-03.png" data-alt="Mascota de Faro">
+            <div class="image-fallback"><span class="pet-silhouette" aria-hidden="true"></span><code>img/mascotas/mascota-03.png</code></div>
+          </figure>
+          <figure class="pet-tile image-slot" data-image="img/mascotas/mascota-04.png" data-alt="Mascota de Faro">
+            <div class="image-fallback"><span class="pet-silhouette" aria-hidden="true"></span><code>img/mascotas/mascota-04.png</code></div>
+          </figure>
+          <figure class="pet-tile image-slot" data-image="img/mascotas/mascota-05.png" data-alt="Mascota de Faro">
+            <div class="image-fallback"><span class="pet-silhouette" aria-hidden="true"></span><code>img/mascotas/mascota-05.png</code></div>
+          </figure>
+        </div>
+        <p class="gallery-note">y muchas más dentro de la app</p>
+      </div>
+    </section>
+
+    <section class="section privacy-section" id="privacidad" aria-labelledby="privacy-title"><div class="container privacy-grid"><div class="privacy-copy"><h2 id="privacy-title">Presente cuando lo necesitas. Invisible cuando no.</h2><p>En Modo Fantasma, Faro se vuelve translúcida y deja pasar los clics a las ventanas de atrás. Las notificaciones siguen siendo legibles para que no pierdas lo importante.</p><div class="privacy-rule"></div><h3>Tu espacio sigue siendo tuyo.</h3><p>Conversiones, capturas, OCR y traducción se procesan en tu equipo: español-inglés viene incluido y puedes descargar portugués, francés, alemán e italiano, o usar DeepL o Microsoft con clave propia. El envío rápido al móvil usa tu misma red Wi-Fi, sin subir archivos a la nube. Algunas funciones opcionales, como letras y clima, pueden necesitar conexión.</p><a class="inline-link" href="#preguntas">Cómo funciona la privacidad</a></div><div class="privacy-visual"><figure class="image-slot ghost-image" data-image="img/modo-fantasma.png" aria-label="Captura del Modo Fantasma"><div class="image-fallback"><span class="placeholder-glyph" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="17" width="56" height="45" rx="7"/><path d="M12 49 27 36l11 10 9-7 21 18M53 29h.1"/></svg></span><span>Faro en Modo Fantasma</span><code>img/modo-fantasma.png</code></div></figure><figure class="ghost-video"><video id="ghost-video" muted loop playsinline controls preload="none" width="1280" height="662" poster="video/poster-web-1280.jpg" aria-describedby="ghost-video-caption"><source src="video/faro-modo-fantasma-web-1280.mp4" type="video/mp4"></video><figcaption id="ghost-video-caption">Así se ve en uso: la isla se vuelve translúcida y los clics llegan a la ventana de atrás. Vídeo sin sonido.</figcaption></figure><div class="privacy-visual-foot"><span>Menos interrupciones</span><span>Más espacio para ti</span></div></div></div></section>
+
+    <section class="section editions-section" id="ediciones" aria-labelledby="ediciones-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <h2 id="ediciones-title">¿Store o Pro?</h2>
+            <p>Son ediciones distintas: una compra en Microsoft Store no activa Faro Pro ni al revés.</p>
+          </div>
+          <span class="section-aside">Elige la que encaje contigo</span>
+        </div>
+
+        <div class="editions-grid">
+          <article class="edition-card">
+            <div class="edition-head">
+              <div>
+                <h3>Faro Store</h3>
+                <p class="edition-price">3,99 USD <span>· prueba gratis de 7 días</span></p>
+              </div>
+              <span class="edition-badge">Microsoft Store</span>
+            </div>
+            <ul class="edition-list">
+              <li>Isla flotante (cápsula o notch), clima, música y letras sincronizadas</li>
+              <li>Capturas con OCR local, traducción en tu equipo y DeepL o Microsoft con clave propia</li>
+              <li>Grabación de pantalla, conversor de archivos, firma de PDF, Pomodoro, agua, notas, portapapeles, envío al celular por QR y 21 mascotas</li>
+              <li>Instalación y actualizaciones gestionadas por Microsoft Store</li>
+            </ul>
+            <div class="edition-actions">
+              <a class="button button-secondary" href="https://apps.microsoft.com/detail/9P4DD78ZZ1D3" target="_blank" rel="noopener noreferrer">Ver en Microsoft Store</a>
+            </div>
+          </article>
+
+          <article class="edition-card edition-card-pro">
+            <div class="edition-head">
+              <div>
+                <h3>Faro Pro</h3>
+                <p class="edition-price">5,99 USD <span>· pago único · 2 equipos</span></p>
+              </div>
+              <span class="edition-badge edition-badge-pro">Edición completa</span>
+            </div>
+            <ul class="edition-list">
+              <li>Todo lo de Faro Store, y además lo que la Store no permite:</li>
+              <li>Walkie-Talkie: mensajes cifrados por Internet o red local, y archivos de hasta 4 GiB en la misma red, entre equipos con Faro Pro</li>
+              <li>Bloqueador de sitios (<code>hosts</code>), batería de periféricos, instalador propio, actualizaciones automáticas y activación por código (también sin internet)</li>
+            </ul>
+            <div class="edition-actions">
+              <!-- Al abrir la venta: botones a /comprar y /descargar del relay. -->
+              <span class="soon">Muy pronto a la venta</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="editions-note">¿Por qué existen dos ediciones? La Microsoft Store solo admite aplicaciones dentro de sus límites técnicos. Faro Pro necesita su propio instalador, actualizaciones propias y acceso directo a la red local para conectar equipos con Faro Pro.</p>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="resenas" aria-labelledby="reviews-title" hidden>
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <h2 id="reviews-title">Lo que dicen quienes usan Faro.</h2>
+            <p>Reseñas publicadas por personas con licencia activa de Faro Pro.</p>
+          </div>
+          <div class="reviews-summary" id="reviews-summary" aria-live="polite">
+            <span class="reviews-stars" id="reviews-avg-stars" aria-hidden="true"></span>
+            <strong id="reviews-summary-text"></strong>
+          </div>
+        </div>
+        <ul class="reviews-grid" id="reviews-list" aria-label="Reseñas de usuarios"></ul>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="preguntas" aria-labelledby="faq-title"><div class="container faq-grid"><div><h2 id="faq-title">Lo que quizá quieras saber.</h2><p>Respuestas breves antes de hacerle sitio a Faro en tu escritorio.</p></div><div class="faq-list"><details><summary>¿En qué versiones de Windows funciona?</summary><p>Faro está disponible para Windows 10 y Windows 11.</p></details><details><summary>¿Si compro Faro en Microsoft Store puedo usar Faro Pro?</summary><p>No. Faro Store y Faro Pro son ediciones distintas e independientes: una compra en Microsoft Store no activa Faro Pro ni al revés.</p></details><details><summary>¿Puedo elegir la forma y el aspecto de la isla?</summary><p>Sí. Puedes usar el modo cápsula o notch, elegir tema Claro u Oscuro y fijar las pestañas que más usas.</p></details><details><summary>¿Mis archivos se suben a internet?</summary><p>La conversión de archivos, las capturas, el OCR y la traducción local (español-inglés incluido; portugués, francés, alemán e italiano descargables) se procesan en tu equipo. Al enviar un archivo al móvil por QR, la transferencia se hace en la misma red Wi-Fi. Letras, clima, la descarga opcional de idiomas o la traducción con tu propia clave de DeepL o Microsoft usan conexión cuando activas esas funciones.</p></details><details><summary>¿Cómo abro la barra de comandos?</summary><p>Presiona <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>K</kbd>. También puedes usar <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>V</kbd> para pegar texto sin formato.</p></details><details><summary>¿Está disponible en español e inglés?</summary><p>Sí. Faro incluye ambos idiomas.</p></details></div></div></section>
+
+    <section class="section download-section" id="descargar" aria-labelledby="download-title">
+      <div class="container download-inner">
+        <div>
+          <h2 id="download-title">Hazle un lugar a Faro.</h2>
+          <p>Para Windows 10 y 11. Ya puedes probarla gratis desde Microsoft Store (3,99 USD). Faro Pro llegará muy pronto (5,99 USD, pago único para 2 equipos).</p>
+        </div>
+        <div class="download-options">
+          <a class="button button-light" id="store-link" href="https://apps.microsoft.com/detail/9P4DD78ZZ1D3" target="_blank" rel="noopener noreferrer">Microsoft Store · 3,99 USD (prueba gratis)</a>
+          <span class="soon soon-dark">Faro Pro · muy pronto</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#inicio" aria-label="Faro, volver al inicio">
+        <img src="img/icono-faro.png" alt="" class="brand-mark" width="30" height="30">
+        <span>Faro</span>
+      </a>
+      <p>Tu espacio, siempre a mano.</p>
+      <nav aria-label="Enlaces del pie de página">
+        <a href="../">FerchoLabs</a>
+        <a href="stories/">Presentación</a>
+        <a href="privacy-policy.html">Privacidad (Store)</a>
+        <a href="privacy-pro.html">Privacidad (Pro)</a>
+        <a href="mailto:fercholabs@outlook.com">fercholabs@outlook.com</a>
+      </nav>
+      <small>© <span id="year">2026</span> Faro · FerchoLabs</small>
+    </div>
+  </footer>
+</body>
+</html>

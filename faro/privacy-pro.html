@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de privacidad de Faro Pro · FerchoLabs</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --fg: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0284c7;
+      --pill: #e0f2fe;
+      --pill-fg: #0369a1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --fg: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #38bdf8;
+        --pill: #082f49;
+        --pill-fg: #7dd3fc;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+      padding: 2rem 1rem 4rem;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem 2.25rem;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    nav a {
+      display: inline-block;
+      background: var(--pill);
+      color: var(--pill-fg);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.875rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-left: 0.4rem;
+    }
+    h1 { margin: 0; font-size: 1.75rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.2rem; }
+    p, li { color: var(--fg); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin: 0.25rem 0 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.92rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.6rem 0.75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--bg); }
+    code {
+      background: var(--bg);
+      padding: 0.15rem 0.35rem;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 2.5rem 0;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Política de privacidad de Faro Pro</h1>
+        <p class="meta">FerchoLabs · Última actualización: 15 de diciembre de 2026</p>
+      </div>
+      <nav aria-label="Idioma">
+        <a href="#es">Español</a>
+        <a href="#en">English</a>
+      </nav>
+    </header>
+
+    <section id="es">
+      <h2>Qué cubre esta política</h2>
+      <p>Esta política es de <strong>Faro Pro</strong>, la edición que se descarga de FerchoLabs y se activa con un código. Explica lo que Faro Pro tiene de más. Las funciones comunes a las dos ediciones (portapapeles, notificaciones, capturas, clima, firma de PDF…) tratan tus datos como dice la <a href="privacy-policy.html">política de Faro Island</a>, salvo lo que se indica aquí.</p>
+      <p>No necesitas una cuenta y Faro Pro no lleva publicidad ni analítica. <strong>Sí se conecta al servidor de Faro</strong>, que FerchoLabs tiene en Cloudflare, para la licencia, las actualizaciones, los Mensajes y los informes de errores. Como en cualquier conexión, el servidor recibe tu dirección IP.</p>
+      <h2>Informes de errores y sugerencias</h2>
+      <ul>
+        <li><strong>Errores automáticos (activado al instalar):</strong> cuando Faro falla o se cierra de golpe, envía al servidor el título y el detalle técnico del error, la versión de Faro, el tipo de Windows y el nombre de autor, si escribiste uno en los ajustes. El detalle técnico puede incluir rutas de archivos, y esas rutas pueden llevar tu nombre de usuario de Windows. Puedes apagarlo en <em>Ajustes › Actualizaciones y soporte › Enviar errores automáticamente</em>.</li>
+        <li><strong>Sugerencias:</strong> solo cuando pulsas enviar. Va lo que escribes, los mismos datos de versión y, si lo marcas, los últimos 10 errores registrados.</li>
+        <li>El servidor guarda los últimos 500 informes; los más antiguos se borran al llegar otros nuevos. No guarda tu dirección IP con ellos.</li>
+      </ul>
+      <h2>Actualizaciones</h2>
+      <p>Faro Pro pregunta al servidor si hay una versión nueva al abrirse y cada 6 horas. Puedes apagarlo en <em>Ajustes › Actualizaciones y soporte</em>. La pregunta no lleva datos tuyos. El instalador se descarga de GitHub, que aplica su propia política, y Faro comprueba su huella SHA-256 antes de abrirlo.</p>
+      <h2>Mensajes por Internet</h2>
+      <p>Mensajes viene <strong>encendido</strong> y se puede apagar en <em>Ajustes › Mensajes</em>.</p>
+      <ul>
+        <li><strong>Registro del equipo:</strong> la primera vez, Faro registra este equipo en el servidor para poder conectarse. Envía el nombre que usas en Mensajes y la versión de Faro. Si no lo has cambiado, ese nombre es la primera parte de tu usuario de Windows. El servidor guarda el nombre, la versión, la dirección IP, la fecha de registro y la de la última conexión, hasta que pidas borrarlos.</li>
+        <li><strong>Contenido:</strong> los mensajes van cifrados de punta a punta. El servidor los entrega al momento y no los guarda: si el contacto no está conectado, no se entregan.</li>
+        <li><strong>Qué puede ver el servidor:</strong> qué equipos están conectados, unos identificadores ocultos de sus conversaciones y cuándo pasa un mensaje y cuánto ocupa. No puede leer el contenido.</li>
+        <li><strong>En tu equipo:</strong> Faro guarda el historial de Mensajes cifrado con tu cuenta de Windows y solo mientras dura tu sesión: se pierde al apagar el equipo o cerrar la sesión de Windows.</li>
+      </ul>
+      <h2>Traducción y letras</h2>
+      <ul>
+        <li><strong>Google sin clave (<code>translate.googleapis.com</code>):</strong> con la traducción en «Automático», si no puede hacerla ninguna de tus claves ni el traductor local, Faro envía a Google el texto que traduces y el idioma. También si eliges Google sin tener clave. Para que nada salga de tu equipo, elige el traductor local en <em>Ajustes › Traducción</em>.</li>
+        <li><strong>Google con tu clave (<code>translation.googleapis.com</code>):</strong> solo si añades una clave de Google Cloud, Faro le envía el texto que traduces y los idiomas. La clave se guarda cifrada con tu cuenta de Windows. Faro cuenta en tu equipo los caracteres enviados cada mes para avisarte antes de que Google empiece a cobrarte.</li>
+        <li><strong>Letras (<code>lrclib.net</code>):</strong> con la letra activada, Faro envía el título, el artista, el álbum y la duración de la canción. Las versiones de Faro Pro hasta la 1.3.1 también enviaban el título, el artista y la duración a Unison (<code>unison.betterlyrics.org</code>).</li>
+      </ul>
+      <h2>Borrar tus datos del servidor</h2>
+      <p>Escribe a <a href="mailto:fercholabs@outlook.com">fercholabs@outlook.com</a> para pedir una copia o el borrado de tu registro de Mensajes, tus informes, tu reseña o los datos de tu licencia. Lo hacemos a mano. Si borramos los datos de una licencia, esa licencia deja de poder activarse.</p>
+      <h2>Licencia y reseñas</h2>
+      <h3>Qué es</h3>
+      <p>Faro Pro necesita un código de activación (un código <code>FARO-…</code> o la clave de Gumroad de tu compra) para funcionar. Cada código sirve para 2 equipos, salvo los de prueba, que sirven para uno y duran 15 días. Desde Faro Pro también puedes escribir una reseña, que se publica cuando la revisamos.</p>
+      <h3>Cuándo usa Internet</h3>
+      <ul>
+        <li><strong>Al activar:</strong> una vez, cuando pulsas «Activar».</li>
+        <li><strong>Comprobaciones:</strong> como mucho 4 veces, a los 8, 15, 22 y 30 días de activar este equipo. Si alguna no puede hacerse porque no hay conexión, Faro sigue funcionando y la intenta más tarde. Cuando están hechas las 4, Faro no vuelve a conectarse por la licencia (salvo las licencias de invitados a Deportes, que se comprueban cada semana).</li>
+        <li><strong>Al quitar la licencia de este equipo</strong> (Ajustes › Acerca de › «Quitar de este equipo»).</li>
+        <li><strong>Reseñas:</strong> solo cuando abres el formulario (para ver la tuya) o la envías.</li>
+      </ul>
+      <h3>A quién se conecta</h3>
+      <ul>
+        <li>El servidor de Faro en Cloudflare (<code>faro-relay…workers.dev</code>), el mismo que usan Mensajes y las actualizaciones de Pro.</li>
+        <li>Si activas con una clave de Gumroad, <strong>ese servidor</strong> (no tu equipo) pregunta a Gumroad (<code>api.gumroad.com</code>) si la clave es de una compra válida y si se reembolsó, al activar y en cada comprobación. Gumroad aplica su propia política a los datos de tu compra.</li>
+      </ul>
+      <h3>Qué envía</h3>
+      <ul>
+        <li><strong>Al activar y en las comprobaciones:</strong> el código o la clave, la <strong>huella del equipo</strong> y la versión de Faro. La huella es un resumen (SHA-256) del identificador que Windows da a tu equipo: no se puede volver atrás para saber el identificador y no dice nada de ti ni de tus archivos.</li>
+        <li><strong>En las comprobaciones y al quitar el equipo:</strong> el permiso que el servidor te dio al activar (dice qué licencia es y qué equipo), con la misma huella.</li>
+        <li><strong>En una reseña:</strong> las estrellas, el texto, el nombre que eliges mostrar (o «Anónimo»), el idioma y la versión de Faro, junto con el permiso.</li>
+        <li><strong>No envía</strong> tu nombre (salvo el que pongas en la reseña), tu correo, tus archivos, tu historial ni ningún tipo de telemetría.</li>
+      </ul>
+      <h3>Qué se guarda en el servidor</h3>
+      <ul>
+        <li><strong>Del código:</strong> solo un resumen (SHA-256), nunca el código en claro; de dónde viene (Gumroad, pago a mano o regalo), una nota interna opcional y si está activo o anulado. De Gumroad, el identificador de la venta, sin tu correo ni tu nombre.</li>
+        <li><strong>De cada equipo:</strong> la huella, la fecha de activación, la de la última comprobación y la versión de Faro. La huella también sirve para que cada equipo use una sola prueba.</li>
+        <li><strong>Un registro</strong> de activaciones, comprobaciones y liberaciones (fecha, resultado y huella), que se borra al año.</li>
+        <li><strong>Contra abusos:</strong> un resumen (SHA-256 con una sal secreta) de tu dirección IP y el número de intentos en esa hora, que se borra a las 48 horas. La IP en claro no se guarda.</li>
+        <li><strong>De la reseña:</strong> las estrellas, el texto, el nombre que elegiste (o ninguno), el idioma, la versión, las fechas y si la marcó el filtro de palabras. Solo se publica si la aprobamos: se ve el nombre que elegiste, las estrellas, el texto, la fecha y si tu licencia fue gratuita.</li>
+      </ul>
+      <h3>Qué se guarda en tu equipo</h3>
+      <ul>
+        <li><code>licencia.json</code>, en la carpeta de datos de Faro: el permiso, el código que activaste (las claves de Gumroad hacen falta en cada comprobación), cuántos equipos lleva la licencia, la fecha más reciente que vio Faro (contra los relojes atrasados), los días de uso (para pedir la reseña al 5.º día, una sola vez) y si ya contestaste ese aviso.</li>
+      </ul>
+      <h3>Borrar tus datos</h3>
+      <ul>
+        <li>«Quitar de este equipo» borra el permiso de tu equipo y marca el equipo como quitado en el servidor.</li>
+        <li>Para borrar tu reseña o los datos de tu licencia en el servidor, escríbenos: lo hacemos a mano.</li>
+      </ul>
+      <h2>Red local</h2>
+      <h3>Mensajes en la misma red (solo Faro Pro)</h3>
+      <p>Es opcional y viene <strong>apagado</strong>. Se activa en <em>Ajustes › Mensajes</em> con «Hablar con mis contactos en la misma red». Sirve para que tú y tus contactos sigáis hablando dentro de la misma Wi-Fi o red de cable, aunque falle Internet. No hay modos, anfitrión, códigos ni puerto que configurar.</p>
+      <p><strong>Cuándo usa la red.</strong> Solo con Mensajes encendido, el interruptor activado y una red que Windows tenga como <strong>privada</strong> o de <strong>dominio</strong> (empresa). En una red pública, desconocida o sin red, Faro no abre nada para esta función. Usa un solo adaptador (Wi-Fi o cable, no VPN ni adaptadores virtuales). Al apagar el interruptor o cerrar Faro se cierra todo. La primera vez, Windows puede preguntarte si permites a Faro usar las redes privadas.</p>
+      <p><strong>Qué abre en tu equipo.</strong></p>
+      <ul>
+        <li>Un puerto TCP en la dirección de ese adaptador (el 47653 o, si está ocupado, otro al azar). Solo atiende a equipos de la misma subred privada.</li>
+        <li>El puerto UDP 47654 para oír los avisos de otros equipos. Este puerto escucha en <strong>todos los adaptadores</strong> del equipo, pero Faro descarta lo que no venga de la subred privada elegida.</li>
+      </ul>
+      <p><strong>Qué anuncia.</strong> Mientras está activo, Faro envía a la red local un aviso breve (al conectarse y después cada 30 segundos) con una etiqueta que <strong>cambia cada 15 minutos</strong> y el número de puerto. También contesta directamente a un contacto al que oye. El aviso <strong>no lleva</strong> tu nombre, tu PIN ni ninguna clave.</p>
+      <p><strong>Quién puede saber que estás ahí.</strong></p>
+      <ul>
+        <li><strong>Quien tenga tu PIN puede saber si estás en su misma red</strong>, aunque ya lo hayas borrado de tus contactos o nunca lo hayas verificado. Si intenta conectarse, también puede obtener tu clave pública de firma, pero Faro no le acepta. Para cortarlo, cambia tu PIN (<em>Ajustes › Mensajes › Mi PIN › Regenerar</em>). Después tendrás que volver a invitar a tus contactos.</li>
+        <li>Cualquiera en la red puede ver que tu equipo envía estos avisos, además de tu dirección IP y la dirección física del adaptador, como con cualquier equipo conectado. Sin tu PIN no puede relacionar la etiqueta contigo.</li>
+      </ul>
+      <p><strong>Quién puede conectar.</strong> Solo tus <strong>contactos verificados</strong>: los que añadiste por invitación y cuya clave tiene Faro guardada. Antes de intercambiar nada, los dos equipos comprueban con esas claves que el otro es quien dice ser. Los contactos añadidos solo con el PIN siguen hablando contigo únicamente por Internet.</p>
+      <p><strong>Cifrado.</strong> La conexión entre los dos equipos va cifrada, con claves nuevas en cada sesión. Los mensajes van además cifrados y firmados de punta a punta, igual que por Internet. Quien vigile la red puede ver direcciones IP, puertos, horarios y tamaños, pero no quiénes sois en Faro ni lo que escribís.</p>
+      <p><strong>Qué sabe de ti un contacto conectado.</strong> Tu dirección IP en la red local y que estás conectado. Para saber qué conversaciones entregarte, los dos equipos intercambian identificadores ocultos de sus conversaciones: puede saber cuántas escuchas, pero solo reconocer las que él también conoce. Faro no reenvía mensajes a terceros.</p>
+      <p><strong>Internet sigue funcionando.</strong> Activar esta opción no desactiva el servidor de Internet: cuando hay conexión, cada mensaje sale por Internet <strong>y</strong> por la red local, y se guarda una sola vez. Lo que viaja directamente por la red local no pasa por servidores de FerchoLabs ni de terceros.</p>
+      <p><strong>Qué se guarda.</strong> En tu equipo solo se guarda si activaste la opción y si ya viste la oferta y el aviso del firewall. Los equipos oídos y los datos de las conexiones quedan en memoria y se pierden al apagar la opción o cerrar Faro. No se escriben en registros ni se envían a ningún servicio. Los mensajes se conservan como los demás de Mensajes.</p>
+      <h3>Archivos por la red local (solo Faro Pro)</h3>
+      <p>En una conversación o un grupo de Mensajes puedes enviar archivos a tus contactos verificados que estén en tu misma red: hasta 10 por envío y hasta 4 GiB cada uno. Usa la opción «Hablar con mis contactos en la misma red». Sin ella, en una red pública o desconocida, o si el contacto no está en tu red, no se puede enviar nada y Faro te dice por qué. Las carpetas no se envían.</p>
+      <p><strong>Por dónde viaja.</strong> Solo por la red local, directamente de tu equipo al del contacto. <strong>Nunca</strong> pasa por el servidor de Internet de Faro ni por ninguna nube, tampoco cuando hay Internet. Si no hay conexión directa con el contacto, el archivo no se envía.</p>
+      <p><strong>Qué viaja al enviar un archivo.</strong></p>
+      <ul>
+        <li><strong>Una oferta</strong>, que es un mensaje más, cifrada y firmada de punta a punta. Lleva el nombre del archivo (solo el nombre, sin la carpeta), su tamaño, su huella SHA-256, un identificador al azar y tu comentario, si escribes uno. <strong>La ruta de la carpeta donde tienes el archivo no sale de tu equipo.</strong></li>
+        <li><strong>El contenido del archivo</strong>, solo cuando el destinatario pulsa <em>Descargar</em>. Va por una conexión aparte, con la misma comprobación de identidad que los mensajes y claves nuevas en cada conexión. Sin ese clic no se envía ningún byte.</li>
+        <li><strong>A quién:</strong> en una conversación, a ese contacto. En un grupo, solo a los integrantes que son tus contactos verificados y están en tu red en ese momento; los demás no reciben nada. Antes de enviar, Faro te dice a cuántos llegará.</li>
+      </ul>
+      <p><strong>Qué ve quien vigila la red.</strong> Direcciones IP, puertos, horarios y cuántos datos pasan, y por tanto el tamaño aproximado del archivo. No ve el nombre, el contenido ni quiénes sois en Faro.</p>
+      <p><strong>Qué sabe el contacto.</strong> Lo que viaja en la oferta: nombre, tamaño, huella y comentario. Quien envía ve el avance de cada descarga y si terminó («Ana lo descargó», «Descargado por 2 de 3»). Cada archivo lo sirve solo el equipo que lo ofreció: Faro no reenvía archivos de otros.</p>
+      <p><strong>Qué se guarda en el equipo que envía.</strong></p>
+      <ul>
+        <li><strong>El archivo no se copia.</strong> Faro lo lee de donde está cuando el otro lo descarga. Si lo cambias o lo borras antes, la descarga se detiene.</li>
+        <li>Lo necesario para servirlo (ruta, tamaño, fecha de modificación, huella y destinatarios) queda <strong>solo en memoria</strong>. Se olvida a las 24 horas, al cancelar el envío o al cerrar Faro. La ruta no se escribe en el historial, en el registro de Windows ni en ningún archivo.</li>
+        <li>La tarjeta del mensaje (nombre, tamaño, huella y estado) se conserva como los demás mensajes.</li>
+      </ul>
+      <p><strong>Qué se guarda en el equipo que recibe.</strong></p>
+      <ul>
+        <li><strong>Mientras se descarga</strong>, un archivo parcial en <code>Descargas\Faro\.parcial\&lt;identificador&gt;.faro-part</code>. Su nombre es el identificador al azar, no el del archivo. Sirve para seguir donde se quedó si se corta la red. Se borra al terminar, al cancelar, si la huella no coincide o si quien lo envió lo cambió o dejó de ofrecerlo. Al abrir Faro se borran los parciales de más de 24 horas.</li>
+        <li><strong>Al terminar</strong>, solo si la huella SHA-256 coincide con la de la oferta, el archivo en <code>Descargas\Faro</code> o en la carpeta que elijas en <em>Ajustes › Mensajes</em>, con un nombre limpio que no sustituye a otro archivo. Faro le pone la <strong>marca de la web</strong> de Windows, la misma que lleva lo que bajas de Internet. Así Windows y SmartScreen lo tratan como descargado, y puedes quitar la marca en <em>Propiedades › Desbloquear</em>. Faro no abre nada por su cuenta, y los archivos que pueden ejecutar programas solo se muestran en su carpeta.</li>
+        <li>Los archivos descargados son tuyos: Faro no los borra ni los mueve después.</li>
+        <li>La tarjeta del mensaje (nombre, tamaño, huella, estado y carpeta donde se guardó) se conserva como los demás mensajes.</li>
+        <li>En los ajustes de Faro: la carpeta de descargas, si la cambias, y si activaste «Preguntar dónde guardar».</li>
+        <li>Si la conversación está cerrada cuando termina la descarga, Faro muestra su aviso de siempre con el nombre del contacto y del archivo.</li>
+        <li><strong>Límite actual:</strong> la limpieza de las 24 horas solo mira la carpeta de descargas configurada. Si usas «Preguntar dónde guardar» o cambias la carpeta mientras una descarga está en pausa, su parcial puede quedarse en la otra carpeta, dentro de <code>.parcial</code>, hasta que lo borres a mano.</li>
+      </ul>
+      <p><strong>Qué nunca sale de tu equipo.</strong></p>
+      <ul>
+        <li>Las rutas y carpetas de tus archivos.</li>
+        <li>Los archivos que no elegiste. Faro solo sirve los que eliges con el clip, sueltas sobre la conversación o envías desde el Estante, y nunca acepta una ruta que le pida otro equipo.</li>
+        <li>Los archivos, sus nombres y sus huellas hacia el servidor de Internet de Faro, FerchoLabs o terceros.</li>
+        <li>Tus parciales y la carpeta donde guardas lo recibido.</li>
+        <li>Faro no escribe en sus registros nombres, rutas ni huellas de archivos.</li>
+      </ul>
+      <h2>Deportes (solo por invitación)</h2>
+      <p>Faro Pro <strong>no incluye</strong> Deportes. Es una función en pruebas que solo aparece en unas pocas licencias gratuitas, a las que FerchoLabs invita. Si no te invitamos, Faro no hace ninguna de estas conexiones.</p>
+      <p>Si tienes Deportes, estando encendido y con equipos o partidos elegidos, Faro consulta marcadores y calendarios en <code>site.api.espn.com</code> (y en <code>statsapi.mlb.com</code> si falla) y muestra escudos de <code>a.espncdn.com</code>. No son servicios de FerchoLabs ni tienen relación con Faro. Ven tu dirección IP, como cualquier sitio web, y el deporte, la liga, la fecha y el partido consultados. Faro no les envía tu nombre, tu código ni datos de tu equipo.</p>
+      <p>Tus favoritos, los partidos que sigues y los avisos ya mostrados se guardan solo en tu equipo. Mientras tu licencia tenga Deportes, Faro la comprueba una vez por semana.</p>
+    </section>
+
+    <hr />
+
+    <section id="en" lang="en">
+      <h2>Faro Pro privacy policy</h2>
+      <p class="meta">FerchoLabs · Last updated: December 15, 2026</p>
+      <h2>What this policy covers</h2>
+      <p>This policy is for <strong>Faro Pro</strong>, the edition you download from FerchoLabs and activate with a code. It explains what Faro Pro adds. Features shared by both editions (clipboard, notifications, captures, weather, PDF signing…) handle your data as described in the <a href="privacy-policy.html">Faro Island policy</a>, except where stated here.</p>
+      <p>You don't need an account, and Faro Pro has no advertising or analytics. <strong>It does connect to Faro's server</strong>, which FerchoLabs runs on Cloudflare, for the license, updates, Messages and error reports. As with any connection, the server receives your IP address.</p>
+      <h2>Error reports and suggestions</h2>
+      <ul>
+        <li><strong>Automatic errors (on by default):</strong> when Faro fails or closes unexpectedly, it sends the server the error's title and technical detail, Faro's version, the type of Windows and the author name, if you wrote one in settings. The technical detail may include file paths, and those paths may contain your Windows user name. You can turn this off in <em>Settings › Updates &amp; support › Send errors automatically</em>.</li>
+        <li><strong>Suggestions:</strong> only when you press send. It includes what you write, the same version details and, if you tick the option, the last 10 recorded errors.</li>
+        <li>The server keeps the last 500 reports; the oldest are deleted as new ones arrive. Your IP address is not stored with them.</li>
+      </ul>
+      <h2>Updates</h2>
+      <p>Faro Pro asks the server whether there is a new version when it opens and every 6 hours. You can turn this off in <em>Settings › Updates &amp; support</em>. The request carries no data about you. The installer is downloaded from GitHub, which applies its own policy, and Faro checks its SHA-256 fingerprint before opening it.</p>
+      <h2>Messages over the internet</h2>
+      <p>Messages is <strong>on by default</strong> and can be turned off in <em>Settings › Messages</em>.</p>
+      <ul>
+        <li><strong>Computer registration:</strong> the first time, Faro registers this computer with the server so it can connect. It sends the name you use in Messages and Faro's version. If you haven't changed it, that name is the first part of your Windows user name. The server keeps the name, version, IP address, registration date and last connection date until you ask us to delete them.</li>
+        <li><strong>Content:</strong> messages are end-to-end encrypted. The server delivers them immediately and does not store them: if your contact isn't connected, they aren't delivered.</li>
+        <li><strong>What the server can see:</strong> which computers are connected, hidden identifiers of their conversations, and when a message passes through and how large it is. It cannot read the content.</li>
+        <li><strong>On your computer:</strong> Faro keeps the Messages history encrypted with your Windows account and only for the current session: it is lost when you shut down or sign out of Windows.</li>
+      </ul>
+      <h2>Translation and lyrics</h2>
+      <ul>
+        <li><strong>Google without a key (<code>translate.googleapis.com</code>):</strong> with translation set to “Automatic”, if none of your keys nor the local translator can do it, Faro sends Google the text you translate and the language. The same happens if you choose Google without having a key. To keep everything on your computer, choose the local translator in <em>Settings › Translate</em>.</li>
+        <li><strong>Google with your key (<code>translation.googleapis.com</code>):</strong> only if you add a Google Cloud key, Faro sends it the text you translate and the languages. The key is stored encrypted with your Windows account. Faro counts the characters sent each month on your computer so it can warn you before Google starts charging you.</li>
+        <li><strong>Lyrics (<code>lrclib.net</code>):</strong> with lyrics on, Faro sends the song's title, artist, album and duration. Faro Pro versions up to 1.3.1 also sent the title, artist and duration to Unison (<code>unison.betterlyrics.org</code>).</li>
+      </ul>
+      <h2>Deleting your data from the server</h2>
+      <p>Write to <a href="mailto:fercholabs@outlook.com">fercholabs@outlook.com</a> to ask for a copy or the deletion of your Messages registration, your reports, your review or your license data. We do it by hand. If we delete a license's data, that license can no longer be activated.</p>
+      <h2>License and reviews</h2>
+      <h3>What it is</h3>
+      <p>Faro Pro needs an activation code (a <code>FARO-…</code> code or the Gumroad key from your purchase) to work. Each code works on 2 computers, except trial codes, which work on one and last 15 days. From Faro Pro you can also write a review, which is published once we check it.</p>
+      <h3>When it goes online</h3>
+      <ul>
+        <li><strong>When activating:</strong> once, when you press “Activate”.</li>
+        <li><strong>Checks:</strong> at most 4 times, 8, 15, 22 and 30 days after activating this computer. If one can't run because there's no connection, Faro keeps working and tries later. Once all 4 are done, Faro doesn't connect again for the license (except licenses invited to Sports, which are checked every week).</li>
+        <li><strong>When removing the license from this computer</strong> (Settings › About › “Remove from this computer”).</li>
+        <li><strong>Reviews:</strong> only when you open the form (to see yours) or send it.</li>
+      </ul>
+      <h3>Who it connects to</h3>
+      <ul>
+        <li>Faro's server on Cloudflare (<code>faro-relay…workers.dev</code>), the same one Messages and Pro updates use.</li>
+        <li>If you activate with a Gumroad key, <strong>that server</strong> (not your computer) asks Gumroad (<code>api.gumroad.com</code>) whether the key belongs to a valid purchase and whether it was refunded, when activating and at each check. Gumroad applies its own policy to your purchase data.</li>
+      </ul>
+      <h3>What it sends</h3>
+      <ul>
+        <li><strong>When activating and at checks:</strong> the code or key, the <strong>computer fingerprint</strong> and Faro's version. The fingerprint is a SHA-256 digest of the ID Windows gives your computer: it can't be turned back into the ID and says nothing about you or your files.</li>
+        <li><strong>At checks and when removing the computer:</strong> the permit the server gave you on activation (it says which license and which computer), with the same fingerprint.</li>
+        <li><strong>In a review:</strong> the stars, the text, the name you choose to show (or “Anonymous”), the language and Faro's version, along with the permit.</li>
+        <li><strong>It does not send</strong> your name (except the one you put in the review), your email, your files, your history or any telemetry.</li>
+      </ul>
+      <h3>What the server keeps</h3>
+      <ul>
+        <li><strong>About the code:</strong> only a SHA-256 digest, never the code itself; where it came from (Gumroad, manual payment or gift), an optional internal note and whether it's active or cancelled. From Gumroad, the sale ID, without your email or name.</li>
+        <li><strong>About each computer:</strong> the fingerprint, the activation date, the date of the last check and Faro's version. The fingerprint is also used so that each computer gets only one trial.</li>
+        <li><strong>A log</strong> of activations, checks and removals (date, result and fingerprint), deleted after a year.</li>
+        <li><strong>Against abuse:</strong> a digest (SHA-256 with a secret salt) of your IP address and the number of attempts in that hour, deleted after 48 hours. The plain IP isn't stored.</li>
+        <li><strong>About the review:</strong> the stars, the text, the name you chose (or none), the language, the version, the dates and whether the word filter flagged it. It's only published if we approve it: it shows the name you chose, the stars, the text, the date and whether your license was free.</li>
+      </ul>
+      <h3>What is stored on your computer</h3>
+      <ul>
+        <li><code>licencia.json</code>, in Faro's data folder: the permit, the code you activated (Gumroad keys are needed at each check), how many computers the license is on, the latest date Faro saw (against clocks set back), the days of use (to ask for a review on day 5, only once) and whether you already answered that prompt.</li>
+      </ul>
+      <h3>Deleting your data</h3>
+      <ul>
+        <li>“Remove from this computer” deletes the permit on your computer and marks the computer as removed on the server.</li>
+        <li>To delete your review or your license data on the server, contact us: we do it by hand.</li>
+      </ul>
+      <h2>Local network</h2>
+      <h3>Messages on the same network (Faro Pro only)</h3>
+      <p>Optional and <strong>off by default</strong>. Turn it on in <em>Settings › Messages</em> with “Talk to my contacts on the same network”. It lets you and your contacts keep talking over the same Wi-Fi or cable network even if the internet goes down. There are no modes, no host, no codes and no port to configure.</p>
+      <p><strong>When it uses the network.</strong> Only with Messages on, the switch on, and a network that Windows marks as <strong>private</strong> or <strong>domain</strong> (work). On a public or unknown network, or with no network, Faro opens nothing for this feature. It uses a single adapter (Wi-Fi or cable, never a VPN or virtual adapter). Turning the switch off or closing Faro closes everything. The first time, Windows may ask whether Faro can use private networks.</p>
+      <p><strong>What it opens on your computer.</strong></p>
+      <ul>
+        <li>A TCP port on that adapter’s address (47653 or, if taken, a random one). It only serves devices on the same private subnet.</li>
+        <li>UDP port 47654, to hear other devices’ announcements. This port listens on <strong>all adapters</strong>, but Faro discards anything that does not come from the chosen private subnet.</li>
+      </ul>
+      <p><strong>What it announces.</strong> While active, Faro sends your local network a short announcement (on connecting, then every 30 seconds) with a tag that <strong>changes every 15 minutes</strong> and the port number. It also replies directly to a contact it hears. The announcement does <strong>not</strong> include your name, your PIN or any key.</p>
+      <p><strong>Who can tell you are there.</strong></p>
+      <ul>
+        <li><strong>Anyone who has your PIN can tell whether you are on their network</strong>, even if you have removed them from your contacts or never verified them. If they try to connect, they can also obtain your public signing key, but Faro does not accept them. To stop this, change your PIN (<em>Settings › Messages › My PIN › Regenerate</em>). You will then need to invite your contacts again.</li>
+        <li>Anyone on the network can see your computer sending these announcements, plus its IP address and adapter hardware address, as with any connected device. Without your PIN they cannot link the tag to you.</li>
+      </ul>
+      <p><strong>Who can connect.</strong> Only your <strong>verified contacts</strong>: those you added through an invitation and whose key Faro has stored. Before exchanging anything, both computers use those keys to check that the other one is who it claims to be. Contacts added with a PIN only keep talking to you over the internet.</p>
+      <p><strong>Encryption.</strong> The connection between the two computers is encrypted, with new keys for every session. Messages are also end-to-end encrypted and signed, as over the internet. Someone watching the network can see IP addresses, ports, timing and sizes, but not who you are in Faro or what you write.</p>
+      <p><strong>What a connected contact learns.</strong> Your local network IP address and that you are online. To know which conversations to deliver, both computers exchange hidden identifiers of their conversations: the contact can tell how many you listen to, but can only recognise the ones they also know. Faro does not forward messages to third parties.</p>
+      <p><strong>The internet path stays on.</strong> Turning this on does not turn off the internet server: when you are online, each message goes over the internet <strong>and</strong> the local network, and is stored once. Traffic sent directly over the local network does not pass through FerchoLabs or third-party servers.</p>
+      <p><strong>What is stored.</strong> Your computer only stores whether you turned the option on and whether you have seen the offer and the firewall notice. Devices heard and connection data stay in memory and are discarded when you turn the option off or close Faro. They are not written to logs or sent to any service. Messages are kept like any other message.</p>
+      <h3>Files over the local network (Faro Pro only)</h3>
+      <p>In a Messages conversation or group you can send files to your verified contacts on the same network: up to 10 per send and up to 4 GiB each. It uses the “Talk to my contacts on the same network” option. Without it, on a public or unknown network, or if the contact is not on your network, nothing can be sent and Faro tells you why. Folders cannot be sent.</p>
+      <p><strong>How it travels.</strong> Only over the local network, directly from your computer to your contact’s. It <strong>never</strong> goes through Faro’s internet server or any cloud, not even when you are online. If there is no direct connection with the contact, the file is not sent.</p>
+      <p><strong>What travels when you send a file.</strong></p>
+      <ul>
+        <li><strong>An offer</strong>, which is just another message, end-to-end encrypted and signed. It contains the file name (the name only, without the folder), its size, its SHA-256 fingerprint, a random identifier and your comment, if you write one. <strong>The path of the folder where you keep the file never leaves your computer.</strong></li>
+        <li><strong>The file contents</strong>, only when the recipient clicks <em>Download</em>. They travel over a separate connection, with the same identity check as messages and new keys for every connection. Without that click, not a single byte is sent.</li>
+        <li><strong>To whom:</strong> in a conversation, to that contact. In a group, only to members who are your verified contacts and are on your network at that moment; the others receive nothing. Before sending, Faro tells you how many it will reach.</li>
+      </ul>
+      <p><strong>What someone watching the network sees.</strong> IP addresses, ports, timing and how much data passes, and therefore the approximate file size. Not the name, the contents or who you are in Faro.</p>
+      <p><strong>What the contact learns.</strong> What the offer carries: name, size, fingerprint and comment. The sender sees each download’s progress and whether it finished (“Ana downloaded it”, “Downloaded by 2 of 3”). Each file is served only by the computer that offered it: Faro does not forward other people’s files.</p>
+      <p><strong>What is stored on the sending computer.</strong></p>
+      <ul>
+        <li><strong>The file is not copied.</strong> Faro reads it from where it is when the other person downloads it. If you change or delete it first, the download stops.</li>
+        <li>What Faro needs to serve it (path, size, modification date, fingerprint and recipients) stays <strong>in memory only</strong>. It is forgotten after 24 hours, when you cancel the send, or when you close Faro. The path is not written to the history, the Windows registry or any file.</li>
+        <li>The message card (name, size, fingerprint and status) is kept like any other message.</li>
+      </ul>
+      <p><strong>What is stored on the receiving computer.</strong></p>
+      <ul>
+        <li><strong>While downloading</strong>, a partial file at <code>Downloads\Faro\.parcial\&lt;identifier&gt;.faro-part</code>. It is named after the random identifier, not the file. It lets the download continue where it stopped if the network drops. It is deleted when the download finishes, when it is cancelled, if the fingerprint does not match, or if the sender changed the file or stopped offering it. When Faro starts, partial files older than 24 hours are deleted.</li>
+        <li><strong>When it finishes</strong>, and only if the SHA-256 fingerprint matches the offer’s, the file in <code>Downloads\Faro</code> or the folder you choose in <em>Settings › Messages</em>, with a clean name that never replaces another file. Faro adds Windows’ <strong>mark of the web</strong>, the same one as files downloaded from the internet, so Windows and SmartScreen treat it as downloaded; you can remove it in <em>Properties › Unblock</em>. Faro never opens anything by itself, and files that can run programs can only be shown in their folder.</li>
+        <li>Downloaded files are yours: Faro does not delete or move them afterwards.</li>
+        <li>The message card (name, size, fingerprint, status and the folder where it was saved) is kept like any other message.</li>
+        <li>In Faro’s settings: the downloads folder, if you change it, and whether you turned on “Ask where to save”.</li>
+        <li>If the conversation is closed when the download finishes, Faro shows its usual notification with the contact’s name and the file name.</li>
+        <li><strong>Current limitation:</strong> the 24-hour cleanup only looks at the configured downloads folder. If you use “Ask where to save”, or change the folder while a download is paused, its partial file may remain in the other folder, inside <code>.parcial</code>, until you delete it yourself.</li>
+      </ul>
+      <p><strong>What never leaves your computer.</strong></p>
+      <ul>
+        <li>The paths and folders of your files.</li>
+        <li>Files you did not choose. Faro only serves the ones you pick with the paper clip, drop on the conversation or send from the Shelf, and never accepts a path requested by another computer.</li>
+        <li>Files, their names and their fingerprints, towards Faro’s internet server, FerchoLabs or third parties.</li>
+        <li>Your partial files and the folder where you keep what you receive.</li>
+        <li>Faro does not write file names, paths or fingerprints to its logs.</li>
+      </ul>
+      <h2>Sports (by invitation only)</h2>
+      <p>Faro Pro <strong>does not include</strong> Sports. It is a test feature that only appears on a few free licenses, by invitation from FerchoLabs. If we didn't invite you, Faro makes none of these connections.</p>
+      <p>If you have Sports, while it is on and you have chosen teams or matches, Faro looks up scores and schedules on <code>site.api.espn.com</code> (and <code>statsapi.mlb.com</code> if that fails) and shows crests from <code>a.espncdn.com</code>. These are not FerchoLabs services and are not related to Faro. They see your IP address, like any website, and the sport, league, date and match being looked up. Faro does not send them your name, your code or data about your computer.</p>
+      <p>Your favorites, the matches you follow and the alerts already shown are stored only on your computer. While your license has Sports, Faro checks it once a week.</p>
+    </section>
+  </main>
+</body>
+</html>

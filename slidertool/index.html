@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="SliderTool: desliza el dedo por los bordes de la pantalla para subir el volumen, cambiar el brillo o volver atrás. Gratis para Android, sin permiso de internet.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="FerchoLabs">
+  <meta property="og:title" content="SliderTool — Gestos en los bordes para Android">
+  <meta property="og:description" content="Desliza el dedo por los bordes de la pantalla para volumen, brillo o Atrás. Gratis, sin permiso de internet.">
+  <meta property="og:url" content="https://fercholabs-apps.github.io/slidertool/">
+  <meta property="og:image" content="https://fercholabs-apps.github.io/slidertool/icono.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="256">
+  <meta property="og:image:height" content="256">
+  <meta property="og:image:alt" content="Icono de SliderTool">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://fercholabs-apps.github.io/slidertool/">
+  <title>SliderTool — Gestos en los bordes para Android · FerchoLabs</title>
+  <link rel="icon" type="image/png" href="icono.png">
+  <link rel="apple-touch-icon" href="icono.png">
+  <script>
+    (() => {
+      let theme;
+      try { theme = localStorage.getItem("faro-theme"); } catch {}
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.dataset.theme = theme;
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.content = theme === "dark" ? "#161e2e" : "#f7f6f2";
+    })();
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="Volver a FerchoLabs">
+        <img class="brand-avatar" src="../img/fercholabs.png" alt="" width="34" height="34">
+        <span>FerchoLabs</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación de SliderTool">
+        <a href="#que-hace">Qué hace</a>
+        <a href="#instalar">Instalar</a>
+        <a href="#privacidad">Privacidad</a>
+        <a href="../faro/">Faro</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Activar tema oscuro" title="Cambiar tema">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.7 15.7A9 9 0 0 1 8.3 3.3 9 9 0 1 0 20.7 15.7Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="st-hero" aria-labelledby="st-title">
+      <div class="container st-hero-grid">
+        <div>
+          <div class="st-brand-row">
+            <img class="st-app-icon" src="icono.png" alt="Icono de SliderTool" width="64" height="64">
+            <span class="platform-pill">Android · Gratis</span>
+          </div>
+          <h1 id="st-title">SliderTool</h1>
+          <p class="st-lead">Desliza el dedo por los bordes de la pantalla para subir el volumen, cambiar el brillo o volver atrás. Gratis, para Android.</p>
+          <p class="st-origin">Nació en una tablet Amazon Fire HD 8: al activar los gestos modernos, el launcher dejaba de funcionar. Con SliderTool puedes dejar los 3 botones clásicos y tener gestos igualmente.</p>
+          <div class="st-actions">
+            <a class="button button-primary" href="https://github.com/FerchoLabs-apps/slidertool/releases/latest/download/SliderTool-Oficial.apk" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Descargar APK oficial
+            </a>
+            <a class="button button-secondary" href="https://ko-fi.com/slidertool" target="_blank" rel="noopener noreferrer">Apoyar en Ko-fi</a>
+          </div>
+          <p class="st-note">Sin permiso de internet · Descarga directa desde GitHub Releases</p>
+        </div>
+
+        <div class="st-hero-media">
+          <figure>
+            <img src="welcome_v2.jpg" alt="Ilustración de SliderTool mostrando zonas de gestos en los bordes izquierdo y derecho de la pantalla" width="896" height="1200">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="st-section st-section-alt" id="que-hace" aria-labelledby="que-hace-title">
+      <div class="container">
+        <h2 id="que-hace-title">Qué hace</h2>
+        <p class="st-section-lead">Ajusta cada borde a tu dispositivo y a cómo sujetas tu teléfono o tablet.</p>
+        <div class="st-features-grid">
+          <article class="st-card">
+            <h3>Bordes independientes</h3>
+            <p>Configura bordes distintos a la izquierda y a la derecha de la pantalla.</p>
+          </article>
+          <article class="st-card">
+            <h3>Posición exacta</h3>
+            <p>Tú eliges dónde empieza y termina cada borde, para que no estorbe al teclado ni a las notificaciones.</p>
+          </article>
+          <article class="st-card">
+            <h3>Volumen, brillo o Atrás</h3>
+            <p>Sube o baja el volumen, ajusta el brillo o vuelve atrás con un solo gesto.</p>
+          </article>
+          <article class="st-card">
+            <h3>Aspecto a tu gusto</h3>
+            <p>Cambia el grosor y la opacidad de los bordes; también puedes ocultarlos por completo.</p>
+          </article>
+          <article class="st-card">
+            <h3>Exclusión por aplicación</h3>
+            <p>Se desactiva solo en las aplicaciones que elijas, como los juegos.</p>
+          </article>
+          <article class="st-card">
+            <h3>Compatible con 3 botones</h3>
+            <p>Conserva los 3 botones clásicos de navegación y añade gestos en los bordes sin romper tu launcher.</p>
+          </article>
+        </div>
+
+        <div class="st-gallery" aria-label="Ilustraciones del asistente de SliderTool">
+          <figure class="st-shot">
+            <img src="welcome_v2.jpg" alt="Zonas configurables en los bordes izquierdo y derecho" width="896" height="1200" loading="lazy">
+            <figcaption>Bordes configurables a ambos lados</figcaption>
+          </figure>
+          <figure class="st-shot">
+            <img src="overlay.jpg" alt="Funcionamiento sobre otras aplicaciones" width="896" height="1200" loading="lazy">
+            <figcaption>Funciona sobre tus aplicaciones</figcaption>
+          </figure>
+          <figure class="st-shot">
+            <img src="brightness.jpg" alt="Control rápido de brillo desde el borde" width="896" height="1200" loading="lazy">
+            <figcaption>Control de brillo y volumen al instante</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="st-section" id="instalar" aria-labelledby="instalar-title">
+      <div class="container st-two-col">
+        <div class="st-panel">
+          <h2 id="instalar-title">Cómo se instala</h2>
+          <ol class="st-steps">
+            <li>Descarga el archivo <strong>SliderTool-Oficial.apk</strong> con el botón de esta página.</li>
+            <li>Ábrelo en tu teléfono o tablet Android.</li>
+            <li>Play Protect puede avisar, porque la aplicación no está en Play Store y pide el permiso de Accesibilidad. Toca <strong>Más detalles</strong> y luego <strong>Instalar de todas formas</strong>.</li>
+            <li>Sigue el asistente de bienvenida para conceder los permisos y ajustar los bordes.</li>
+          </ol>
+        </div>
+
+        <div class="st-panel" id="privacidad">
+          <h2>Privacidad</h2>
+          <span class="st-privacy-badge">Sin permiso de internet</span>
+          <p>SliderTool necesita los permisos de <strong>Accesibilidad</strong> y <strong>Mostrar sobre otras aplicaciones</strong> únicamente para detectar tus gestos en los bordes y ejecutar volumen, brillo o Atrás.</p>
+          <p>La aplicación <strong>no tiene permiso de internet</strong>, así que no puede enviar tus datos a ningún sitio ni mostrar publicidad.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="st-cta-band" aria-labelledby="st-cta-title">
+      <div class="container st-cta-inner">
+        <div>
+          <h2 id="st-cta-title">Descarga SliderTool gratis</h2>
+          <p>Si te resulta útil en tu teléfono o tablet, puedes apoyar el proyecto en Ko-fi.</p>
+        </div>
+        <div class="st-actions" style="margin-top:0">
+          <a class="button button-light" href="https://github.com/FerchoLabs-apps/slidertool/releases/latest/download/SliderTool-Oficial.apk" target="_blank" rel="noopener noreferrer">Descargar APK</a>
+          <a class="button button-outline-light" href="https://ko-fi.com/slidertool" target="_blank" rel="noopener noreferrer">Apoyar en Ko-fi</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="../">
+        <img class="brand-avatar" src="../img/fercholabs.png" alt="" width="28" height="28">
+        <span>FerchoLabs</span>
+      </a>
+      <nav class="footer-links" aria-label="Enlaces del pie de página">
+        <a href="../">Portada</a>
+        <a href="../faro/">Faro</a>
+        <a href="https://ko-fi.com/slidertool" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+        <a href="mailto:fercholabs@outlook.com">fercholabs@outlook.com</a>
+      </nav>
+      <p class="footer-copy">© <span id="year">2026</span> SliderTool · FerchoLabs</p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const btn = document.querySelector(".theme-toggle");
+      const meta = document.querySelector('meta[name="theme-color"]');
+      const sync = (t) => {
+        const label = t === "dark" ? "Activar tema claro" : "Activar tema oscuro";
+        btn?.setAttribute("aria-label", label);
+        if (btn) btn.title = label;
+        if (meta) meta.content = t === "dark" ? "#161e2e" : "#f7f6f2";
+      };
+      sync(root.dataset.theme);
+      btn?.addEventListener("click", () => {
+        const next = root.dataset.theme === "dark" ? "light" : "dark";
+        root.dataset.theme = next;
+        sync(next);
+        try { localStorage.setItem("faro-theme", next); } catch {}
+      });
+      const y = document.getElementById("year");
+      if (y) y.textContent = String(new Date().getFullYear());
+    })();
+  </script>
+</body>
+</html>
