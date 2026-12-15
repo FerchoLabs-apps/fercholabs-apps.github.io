@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de privacidad de Faro Island · FerchoLabs</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --fg: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0284c7;
+      --pill: #e0f2fe;
+      --pill-fg: #0369a1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --fg: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #38bdf8;
+        --pill: #082f49;
+        --pill-fg: #7dd3fc;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+      padding: 2rem 1rem 4rem;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem 2.25rem;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    nav a {
+      display: inline-block;
+      background: var(--pill);
+      color: var(--pill-fg);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.875rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-left: 0.4rem;
+    }
+    h1 { margin: 0; font-size: 1.75rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.2rem; }
+    p, li { color: var(--fg); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin: 0.25rem 0 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.92rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.6rem 0.75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--bg); }
+    code {
+      background: var(--bg);
+      padding: 0.15rem 0.35rem;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 2.5rem 0;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Política de privacidad de Faro Island</h1>
+        <p class="meta">FerchoLabs · Última actualización: 15 de diciembre de 2026</p>
+      </div>
+      <nav aria-label="Idioma">
+        <a href="#es">Español</a>
+        <a href="#en">English</a>
+      </nav>
+    </header>
+
+    <section id="es">
+      <h2>1. Resumen</h2>
+      <p>
+        <strong>Faro Island</strong> es una aplicación de productividad para Windows. Esta política corresponde a la edición de Microsoft Store.
+        No necesitas una cuenta. FerchoLabs no recibe tus archivos, textos, grabaciones ni historiales: Faro no incluye publicidad, analítica ni envío automático de errores.
+        Algunas funciones se conectan a servicios de terceros; se explican en el apartado 4.
+      </p>
+
+      <h2>2. Datos que se guardan en tu equipo</h2>
+      <p>La configuración y la actividad se guardan en la carpeta de datos de Faro de tu perfil de Windows (<code>%APPDATA%\com.faro.app</code> o la carpeta equivalente de la aplicación instalada):</p>
+      <ul>
+        <li>Preferencias, notas, recordatorios, registro de agua, sesiones de Pomodoro, archivos puestos en el Estante y registros de errores.</li>
+        <li><strong>Portapapeles</strong> (activado al instalar): hasta 1.000 textos y 100 imágenes que copies, además de los que fijes. Puedes apagarlo, ignorar aplicaciones y borrar el historial.</li>
+        <li><strong>Notificaciones de Windows</strong> (activado al instalar): Faro lee las notificaciones, incluidas las de apps de mensajería como WhatsApp o Telegram, para mostrarlas en la isla. Por defecto guarda la aplicación, el título y la hora, sin el texto del mensaje, durante 7 días y hasta 500 avisos. El título puede contener el nombre de un contacto. Puedes guardar también el texto, no guardar nada, excluir aplicaciones, borrar el historial o apagar la función.</li>
+        <li><strong>Traducciones:</strong> las últimas 500, con su resultado, para no repetirlas.</li>
+        <li><strong>Letras</strong> de canciones ya consultadas.</li>
+        <li><strong>Uso de cámara y micrófono:</strong> con los indicadores activos, hasta 200 registros con la aplicación, el dispositivo y las horas de inicio y fin.</li>
+        <li><strong>Claves propias</strong> de DeepL o Microsoft Translator, si las añades: se guardan cifradas con tu cuenta de Windows.</li>
+      </ul>
+      <p>Salvo esas claves, estos datos no se cifran: cualquiera con acceso a tu cuenta de Windows puede leerlos.</p>
+      <p>Las capturas, grabaciones, notas de voz y archivos convertidos se guardan como archivos normales en las carpetas de tu equipo.</p>
+
+      <h2>3. Micrófono, cámara, pantalla y otros accesos</h2>
+      <ul>
+        <li><strong>Micrófono:</strong> Faro lo usa al grabar con voz. También lo abre para mostrar el medidor de nivel en las pantallas de grabación; ese sonido no se guarda. Si grabas la pantalla y enciendes la cámara, Faro abre el micrófono para esa grabación y te avisa. No cambia el silencio ni el volumen del micrófono en Windows.</li>
+        <li><strong>Cámara:</strong> solo cuando abres la burbuja o la vista de cámara, o grabas con ella.</li>
+        <li><strong>Pantalla, texto y códigos QR:</strong> la captura, el reconocimiento de texto de Windows y la lectura de QR se hacen en tu equipo.</li>
+        <li><strong>Transformar:</strong> los archivos se convierten en tu equipo, sin subirlos. Algunas conversiones usan Microsoft Word si lo tienes instalado.</li>
+        <li><strong>Firma de PDF:</strong> para firmar, Faro lee en tu equipo el PDF y tu certificado en archivo <code>.p12</code> (o <code>.pfx</code>). La clave del certificado se usa solo en el momento de firmar: no se guarda, no se escribe en ningún registro y el certificado no se instala en Windows. La firma la hace Windows (CryptoAPI) y Faro no envía nada a internet: ni el documento, ni el certificado, ni la clave. El PDF firmado se guarda como un archivo nuevo y el original no se modifica. Para la próxima vez, Faro recuerda solo en tu equipo la ruta del certificado (nunca su clave), la página y la posición del último sello y el tamaño elegido; se borran si eliminas la carpeta de datos de Faro (apartado 5).</li>
+        <li><strong>Música e indicadores:</strong> Faro consulta a Windows qué está sonando y el estado de volumen, batería, Wi-Fi, Bluetooth, dispositivos y descargas.</li>
+        <li><strong>Portapapeles y foco:</strong> con la detección automática, Faro identifica en tu equipo el idioma del texto copiado. Con el Pomodoro, puede comprobar si hay actividad de teclado o ratón y qué aplicación está en primer plano para pausar o minimizar las que elijas. No registra las teclas que pulsas.</li>
+      </ul>
+
+      <h2>4. Conexiones a internet y a tu red local</h2>
+      <p>Los servicios de la tabla reciben, además de lo indicado, tu dirección IP y el nombre y la versión de Faro, como en cualquier conexión.</p>
+      <table>
+        <thead>
+          <tr><th>Función</th><th>Proveedor / dominio</th><th>Qué se envía y cuándo</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Letras de canciones</td>
+            <td><code>lrclib.net</code></td>
+            <td>Título, artista, álbum y duración de la canción. La letra viene activada: se consulta cuando suena música y puedes apagarla en Ajustes. Si tienes el archivo <code>.lrc</code> en tu carpeta Música, no se consulta fuera.</td>
+          </tr>
+          <tr>
+            <td>Clima</td>
+            <td><code>api.met.no</code></td>
+            <td>Coordenadas de la ciudad que elijas, de forma periódica mientras el clima esté activado. Viene apagado. El buscador de ciudades funciona en tu equipo.</td>
+          </tr>
+          <tr>
+            <td>Traducción con tu clave</td>
+            <td><code>api-free.deepl.com</code>, <code>api.deepl.com</code> o <code>api.cognitive.microsofttranslator.com</code></td>
+            <td>Solo si añades una clave: el texto que traduces y los idiomas.</td>
+          </tr>
+          <tr>
+            <td>Descarga de idiomas</td>
+            <td>Servidor público de modelos de Mozilla (<code>storage.googleapis.com</code>)</td>
+            <td>La petición de los archivos del idioma cuando pulsas <strong>Descargar</strong>. Tu texto no se envía. Español ⇄ inglés viene incluido.</td>
+          </tr>
+          <tr>
+            <td>Modelo de voz para transcribir</td>
+            <td>Hugging Face (<code>huggingface.co</code>, modelos de <em>whisper.cpp</em>)</td>
+            <td>La petición del archivo del modelo (<code>base</code>, unos 148 MB, o <code>small</code>, unos 488 MB) solo cuando pulsas <strong>Descargar modelo</strong> en Transformar. Faro comprueba su tamaño y su huella SHA-256 antes de guardarlo. La transcripción se hace en tu equipo: tus audios, vídeos y textos no se envían.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><strong>Enviar un archivo a otro dispositivo:</strong> si lo eliges desde el Estante, Faro muestra un código QR y ofrece ese archivo en tu red Wi-Fi durante un máximo de 5 minutos, mediante HTTP sin cifrar. Úsalo solo en redes de confianza.</p>
+      <p><strong>Enlaces:</strong> al abrir un enlace desde Faro se usa tu navegador, y se aplica la política de ese sitio.</p>
+      <p><strong>Microsoft Store:</strong> Faro consulta a Windows el estado y la fecha de fin de la prueba para avisarte. Las compras, las descargas y las actualizaciones las gestiona Microsoft según su propia política.</p>
+      <p>Créditos del traductor local: <a href="https://github.com/mozilla/translations">modelos de Mozilla</a>, <a href="https://docs.rs/crate/fxtranslate/0.5.0/source/">código fuente de fxtranslate</a> y <a href="https://www.mozilla.org/en-US/MPL/2.0/">licencia MPL 2.0</a>. Transcripción local: <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a> (licencia MIT).</p>
+
+      <h2>5. Conservación y borrado</h2>
+      <p>Los datos permanecen en tu equipo hasta que los borres o se alcancen los límites anteriores. Desde Faro puedes borrar los historiales del portapapeles, de notificaciones, de traducciones, de letras y de uso de cámara y micrófono, y los modelos de voz descargados (en Ajustes › Transformar). Al desinstalar, comprueba si queda la carpeta de datos y elimínala si quieres borrarlo todo. Tus capturas, grabaciones y archivos convertidos no se borran al desinstalar.</p>
+
+      <h2>6. Menores</h2>
+      <p>Faro es una herramienta de uso general. No está dirigida a menores de forma específica y FerchoLabs no recopila datos de sus usuarios.</p>
+
+      <h2>7. Cambios y contacto</h2>
+      <p>Si esta política cambia, publicaremos aquí la nueva versión con su fecha. Sitio de <a href="https://fercholabs-apps.github.io/faro/">Faro Island</a>. Consultas: <a href="mailto:fercholabs@outlook.com">fercholabs@outlook.com</a>.</p>
+    </section>
+
+    <hr />
+
+    <section id="en" lang="en">
+      <h2>Privacy Policy (English)</h2>
+      <p class="meta">FerchoLabs · Last updated: December 15, 2026</p>
+
+      <h2>1. Summary</h2>
+      <p><strong>Faro Island</strong> is a Windows productivity app. This policy covers the Microsoft Store edition. No account is needed. FerchoLabs does not receive your files, text, recordings or histories: Faro has no advertising, analytics or automatic error reporting. Some features connect to third-party services, described in section 4.</p>
+
+      <h2>2. Data stored on your device</h2>
+      <p>Settings and activity are stored in Faro’s data folder in your Windows profile (<code>%APPDATA%\com.faro.app</code> or the installed app’s equivalent folder):</p>
+      <ul>
+        <li>Preferences, notes, reminders, water log, Pomodoro sessions, files placed on the Shelf and error logs.</li>
+        <li><strong>Clipboard</strong> (on by default): up to 1,000 text entries and 100 images you copy, plus the ones you pin. You can turn it off, ignore apps and clear the history.</li>
+        <li><strong>Windows notifications</strong> (on by default): Faro reads notifications, including those from messaging apps such as WhatsApp or Telegram, to show them in the island. By default it keeps the app, title and time, without the message text, for 7 days and up to 500 notifications. A title may contain a contact’s name. You can also keep the text, keep nothing, exclude apps, clear the history or turn the feature off.</li>
+        <li><strong>Translations:</strong> the last 500, with their results.</li>
+        <li><strong>Lyrics</strong> already looked up.</li>
+        <li><strong>Camera and microphone usage:</strong> with indicators on, up to 200 records with app, device, start and end times.</li>
+        <li><strong>Your own</strong> DeepL or Microsoft Translator keys, if you add them, encrypted with your Windows account.</li>
+      </ul>
+      <p>Apart from those keys, this data is not encrypted: anyone with access to your Windows account can read it. Screenshots, recordings, voice notes and converted files are saved as regular files in your folders.</p>
+
+      <h2>3. Microphone, camera, screen and other access</h2>
+      <ul>
+        <li><strong>Microphone:</strong> used when you record with voice, and to show the level meter on recording screens (that sound is not saved). If you record the screen and turn on the camera, Faro opens the microphone for that recording and tells you. It does not change the Windows mute or volume of your microphone.</li>
+        <li><strong>Camera:</strong> only when you open the camera bubble or view, or record with it.</li>
+        <li><strong>Screen, text and QR codes:</strong> capture, Windows text recognition and QR reading happen on your device.</li>
+        <li><strong>File conversion:</strong> files are converted on your device and not uploaded. Some conversions use Microsoft Word if installed.</li>
+        <li><strong>PDF signing:</strong> to sign, Faro reads the PDF and your <code>.p12</code> (or <code>.pfx</code>) certificate file on your device. The certificate password is used only while signing: it is not stored, not logged, and the certificate is not installed in Windows. Windows (CryptoAPI) creates the signature and Faro sends nothing over the internet: not the document, the certificate or the password. The signed PDF is saved as a new file and the original is left unchanged. For next time, Faro remembers on your device only the certificate’s path (never its password), the page and position of the last stamp and the chosen size; they are removed if you delete Faro’s data folder (section 5).</li>
+        <li><strong>Music and indicators:</strong> Faro asks Windows what is playing and the state of volume, battery, Wi-Fi, Bluetooth, devices and downloads.</li>
+        <li><strong>Clipboard and focus:</strong> with automatic detection, Faro identifies the language of copied text on your device. With Pomodoro, it may check for keyboard or mouse activity and the foreground app to pause or minimize the ones you choose. It does not log keystrokes.</li>
+      </ul>
+
+      <h2>4. Internet and local network connections</h2>
+      <p>These services also receive your IP address and Faro’s name and version, as in any connection.</p>
+      <ul>
+        <li><strong>Lyrics</strong> (<code>lrclib.net</code>): track title, artist, album and duration. Lyrics are on by default and requested when music plays; you can turn them off in Settings. A matching local <code>.lrc</code> file is used without any request.</li>
+        <li><strong>Weather</strong> (<code>api.met.no</code>): coordinates of the city you choose, periodically while weather is on. Off by default. City search runs on your device.</li>
+        <li><strong>Translation with your key</strong> (DeepL or Microsoft Translator): only if you add a key, the text you translate and the languages.</li>
+        <li><strong>Language downloads</strong> (Mozilla’s public model server, <code>storage.googleapis.com</code>): the request for the files when you select <strong>Download</strong>. Your text is not sent. Spanish ⇄ English is included.</li>
+        <li><strong>Speech model for transcription</strong> (Hugging Face, <code>huggingface.co</code>, <em>whisper.cpp</em> models): the request for the model file (<code>base</code>, about 148 MB, or <code>small</code>, about 488 MB) only when you select <strong>Download model</strong> in Convert. Faro checks its size and SHA-256 hash before saving it. Transcription runs on your device: your audio, video and text are not sent.</li>
+        <li><strong>Send a file to another device:</strong> if you choose it from the Shelf, Faro shows a QR code and serves that file on your Wi-Fi network for up to 5 minutes over unencrypted HTTP. Use it only on trusted networks.</li>
+        <li><strong>Links and Microsoft Store:</strong> links open in your browser. Faro asks Windows for the trial status and expiry date. Microsoft handles purchases, downloads and updates under its own policy.</li>
+      </ul>
+      <p>Local translation credits: <a href="https://github.com/mozilla/translations">Mozilla models</a>, <a href="https://docs.rs/crate/fxtranslate/0.5.0/source/">fxtranslate source</a> and <a href="https://www.mozilla.org/en-US/MPL/2.0/">MPL 2.0 license</a>. Local transcription: <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a> (MIT license).</p>
+
+      <h2>5. Retention and deletion</h2>
+      <p>Data stays on your device until you delete it or the limits above are reached. In Faro you can clear the clipboard, notification, translation, lyrics, and camera and microphone histories, and downloaded speech models (Settings › Convert). After uninstalling, check whether the data folder remains and delete it to remove everything. Screenshots, recordings and converted files are not removed.</p>
+
+      <h2>6. Children</h2>
+      <p>Faro is a general-purpose tool. It is not specifically directed at children, and FerchoLabs does not collect data from its users.</p>
+
+      <h2>7. Changes and contact</h2>
+      <p>If this policy changes, the new version and date will be published here. <a href="https://fercholabs-apps.github.io/faro/">Faro Island website</a>. Email: <a href="mailto:fercholabs@outlook.com">fercholabs@outlook.com</a>.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="robots" content="noindex">
+  <title>Página no encontrada — FerchoLabs</title>
+  <script>
+    (() => {
+      let theme;
+      try { theme = localStorage.getItem("faro-theme"); } catch {}
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.dataset.theme = theme;
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.content = theme === "dark" ? "#161e2e" : "#f7f6f2";
+    })();
+  </script>
+  <link rel="icon" type="image/png" href="/img/fercholabs.png">
+  <link rel="apple-touch-icon" href="/img/fercholabs.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="not-found container">
+    <img class="not-found-logo" src="/img/fercholabs.png" alt="FerchoLabs" width="84" height="84">
+    <p class="not-found-code">ERROR 404</p>
+    <h1>Esta página no existe</h1>
+    <p>El enlace que abriste no está disponible o cambió de dirección. Puedes volver a la portada de FerchoLabs o ir directo a una aplicación.</p>
+    <div class="not-found-actions">
+      <a class="button button-primary" href="/">Portada de FerchoLabs</a>
+      <a class="button button-secondary" href="/faro/">Faro</a>
+      <a class="button button-secondary" href="/slidertool/">SliderTool</a>
+    </div>
+  </main>
+</body>
+</html>
