@@ -328,3 +328,32 @@ document.querySelectorAll("[data-share]").forEach((button) => {
     }
   });
 });
+
+/* Al descargar Faro Pro: la descarga sigue su curso y se explica la pantalla azul de Windows. */
+const windowsNotice = document.querySelector("#pantalla-azul");
+if (windowsNotice && typeof HTMLDialogElement === "function") {
+  const dialog = document.createElement("dialog");
+  dialog.className = "download-dialog";
+  dialog.setAttribute("aria-labelledby", "download-dialog-title");
+  const title = document.createElement("h2");
+  title.id = "download-dialog-title";
+  title.textContent = "Tu descarga de Faro Pro está empezando.";
+  const notice = windowsNotice.cloneNode(true);
+  notice.removeAttribute("id");
+  const close = document.createElement("button");
+  close.type = "button";
+  close.className = "button button-gold";
+  close.textContent = "Entendido";
+  close.addEventListener("click", () => dialog.close());
+  dialog.append(title, notice, close);
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+  document.body.append(dialog);
+  document.querySelectorAll('a[href$="/descargar"]').forEach((link) => {
+    link.addEventListener("click", () => {
+      if (!dialog.open) dialog.showModal();
+      dialog.scrollTop = 0;
+    });
+  });
+}
