@@ -39,7 +39,7 @@
         theme === "dark" ? "#161e2e" : "#f7f6f2";
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=funciones">
+  <link rel="stylesheet" href="styles.css?v=venta">
   <script defer src="app.js?v=funciones"></script>
 </head>
 <body>
@@ -367,8 +367,8 @@
               <li>Bloqueador de sitios (<code>hosts</code>), batería de periféricos, instalador propio, actualizaciones automáticas y activación por código (también sin internet)</li>
             </ul>
             <div class="edition-actions">
-              <!-- Al abrir la venta: botones a /comprar y /descargar del relay. -->
-              <span class="soon">Muy pronto a la venta</span>
+              <a class="button button-primary" href="https://faro-relay.ferisland-41d5a1a3.workers.dev/comprar" target="_blank" rel="noopener noreferrer">Comprar Faro Pro (5,99 USD)</a>
+              <a class="button button-secondary" href="https://faro-relay.ferisland-41d5a1a3.workers.dev/descargar">Descargar Faro Pro</a>
             </div>
           </article>
         </div>
@@ -399,11 +399,13 @@
       <div class="container download-inner">
         <div>
           <h2 id="download-title">Hazle un lugar a Faro.</h2>
-          <p>Para Windows 10 y 11. Ya puedes probarla gratis desde Microsoft Store (3,99 USD). Faro Pro llegará muy pronto (5,99 USD, pago único para 2 equipos).</p>
+          <p>Para Windows 10 y 11. Elige Microsoft Store (3,99 USD con prueba gratis) o Faro Pro (5,99 USD, pago único para 2 equipos).</p>
         </div>
         <div class="download-options">
           <a class="button button-light" id="store-link" href="https://apps.microsoft.com/detail/9P4DD78ZZ1D3" target="_blank" rel="noopener noreferrer">Microsoft Store · 3,99 USD (prueba gratis)</a>
-          <span class="soon soon-dark">Faro Pro · muy pronto</span>
+          <a class="button button-gold" id="buy-pro-link" href="https://faro-relay.ferisland-41d5a1a3.workers.dev/comprar" target="_blank" rel="noopener noreferrer">Comprar Faro Pro · 5,99 USD</a>
+          <a class="button button-outline" id="direct-link" href="https://faro-relay.ferisland-41d5a1a3.workers.dev/descargar">Descargar Faro Pro</a>
+          <p class="download-note">Faro Pro se activa con la clave que recibes al comprar. Si Windows avisa de que no reconoce el programa, pulsa «Más información» y «Ejecutar de todas formas».</p>
         </div>
       </div>
     </section>

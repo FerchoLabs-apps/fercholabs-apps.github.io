@@ -986,7 +986,7 @@ kbd {
 
 .download-inner {
   display: grid;
-  grid-template-columns: minmax(0,1fr) auto;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.3fr);
   gap: 15px 40px;
   align-items: end;
 }
@@ -1027,7 +1027,7 @@ kbd {
 }
 
 .download-note {
-  grid-column: 1/-1;
+  flex-basis: 100%;
   font-size: .875rem;
   text-align: right;
 }
