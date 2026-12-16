@@ -7,7 +7,7 @@ const modules = {
     title: "Tu música también tiene su lugar.",
     description: "Controla lo que escuchas sin cambiar de ventana. Sigue la letra sincronizada y deja que el visualizador acompañe el ritmo.",
     points: ["Spotify, Apple Music, YouTube Music y reproductores locales", "Letras sincronizadas y visualizador en tiempo real", "Volumen con la rueda del mouse sobre la isla"],
-    image: "img/modulo-musica.png",
+    image: "img/modulo-musica.png?v=2",
     alt: "Módulo Música y Letras de Faro"
   },
   conversor: {
@@ -34,7 +34,7 @@ const modules = {
     title: "Un tiempo para avanzar. Otro para respirar.",
     description: "Organiza sesiones Pomodoro y descansos con el ritmo que mejor te funcione.",
     points: ["Temporizador Pomodoro", "Sesiones de trabajo y descansos"],
-    image: "img/modulo-enfoque.png",
+    image: "img/modulo-enfoque.png?v=2",
     alt: "Temporizador Pomodoro de Faro"
   },
   agua: {
@@ -42,7 +42,7 @@ const modules = {
     title: "Una pausa pequeña también cuenta.",
     description: "Recibe recordatorios de hidratación, registra lo que bebes y consulta tu avance sin abrir otra ventana.",
     points: ["Recordatorios inteligentes", "Registro diario y anillo de progreso en la isla"],
-    image: "img/modulo-agua.png",
+    image: "img/modulo-agua.png?v=2",
     alt: "Seguimiento de hidratación de Faro"
   },
   portapapeles: {
@@ -58,7 +58,7 @@ const modules = {
     title: "Anótalo antes de que se escape.",
     description: "Escribe notas rápidas, mira el calendario mensual y crea recordatorios locales desde el mismo lugar.",
     points: ["Notas siempre a mano", "Calendario y recordatorios locales"],
-    image: "img/modulo-notas.png",
+    image: "img/modulo-notas.png?v=2",
     alt: "Notas y calendario de Faro"
   },
   sistema: {
@@ -66,7 +66,7 @@ const modules = {
     title: "Tu equipo, a simple vista.",
     description: "Consulta avisos de Windows, el estado del equipo y los controles que sueles necesitar durante el día.",
     points: ["Centro de notificaciones y monitor de CPU, RAM, red y disco", "Audio, Wi-Fi, Bluetooth, energía y clima local"],
-    image: "img/modulo-sistema.png",
+    image: "img/modulo-sistema.png?v=2",
     alt: "Panel de sistema de Faro"
   }
 };
