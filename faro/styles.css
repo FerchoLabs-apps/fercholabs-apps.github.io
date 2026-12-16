@@ -1553,6 +1553,53 @@ kbd {
   border-top: 1px solid var(--line);
 }
 
+.edition-check {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-size: .84rem;
+  line-height: 1.55;
+}
+
+.edition-check p {
+  margin: 0;
+}
+
+.edition-check strong {
+  color: var(--ink);
+}
+
+.edition-check a {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.edition-check summary {
+  width: fit-content;
+  padding: 4px 0;
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.edition-check code {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-family: Consolas, monospace;
+  font-size: .92em;
+  overflow-wrap: anywhere;
+}
+
+.edition-check details > code {
+  display: block;
+  margin: 4px 0 8px;
+  padding: 8px 10px;
+}
+
 .button-secondary {
   background: var(--surface);
   color: var(--ink);
