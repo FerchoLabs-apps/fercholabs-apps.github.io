@@ -6,8 +6,8 @@ const FARO_CONFIG = {
   // Enlace oficial de Faro en Microsoft Store.
   storeUrl: "https://apps.microsoft.com/detail/9P4DD78ZZ1D3",
 
-  // Enlace para comprar Faro Pro: vacío hasta que se abra la venta.
-  proGumroadUrl: "",
+  // Enlace para comprar Faro Pro.
+  proGumroadUrl: "https://faro-relay.ferisland-41d5a1a3.workers.dev/comprar",
 
   // Endpoint público de reseñas aprobadas.
   reviewsApiUrl: "https://faro-relay.ferisland-41d5a1a3.workers.dev/v2/reviews?lang=es&limit=6",
