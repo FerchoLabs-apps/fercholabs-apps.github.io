@@ -49,7 +49,7 @@ const modules = {
     number: "06 / 08",
     title: "Lo que copias, listo para volver.",
     description: "Recupera texto e imágenes del historial, guarda archivos temporalmente en el Estante y compártelos con tu móvil.",
-    points: ["Pegado sin formato con Ctrl + Alt + V", "Envío al celular por QR en la misma Wi-Fi, sin subir archivos"],
+    points: ["Buscador y copias fijadas para lo que más usas", "Envío al celular por QR en la misma Wi-Fi, sin subir archivos"],
     image: "img/modulo-portapapeles.png",
     alt: "Portapapeles y Estante de Faro"
   },
