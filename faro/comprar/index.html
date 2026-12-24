@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Comprar Faro Pro · FerchoLabs</title>
+  <meta name="description" content="Compra Faro Pro: con tarjeta o PayPal en Gumroad, o por transferencia bancaria o Deuna. Pago único para 2 equipos. ¿Tienes un código de descuento? Úsalo aquí." />
+  <meta name="theme-color" content="#161e2e" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" type="image/png" href="../stories/assets/icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="Faro · FerchoLabs" />
+  <meta property="og:title" content="Comprar Faro Pro" />
+  <meta property="og:description" content="Tarjeta, PayPal, transferencia o Deuna. Pago único para 2 equipos. ¿Tienes un código de descuento? Úsalo aquí." />
+  <meta property="og:url" content="https://fercholabs-apps.github.io/faro/comprar/" />
+  <meta property="og:image" content="https://fercholabs-apps.github.io/faro/stories/assets/og-icon.jpg?v=5" />
+  <meta property="og:image:secure_url" content="https://fercholabs-apps.github.io/faro/stories/assets/og-icon.jpg?v=5" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="600" />
+  <meta property="og:image:height" content="600" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="canonical" href="https://fercholabs-apps.github.io/faro/comprar/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-outer: #080c15;
+      --bg-base: #161e2e;
+      --surface: rgba(34, 42, 60, 0.72);
+      --surface-strong: rgba(22, 30, 46, 0.92);
+      --border-subtle: rgba(255, 247, 237, 0.1);
+      --text-main: #fff7ed;
+      --text-secondary: #c9d2e3;
+      --text-muted: #98a4bc;
+      --amber: #ffd580;
+      --amber-ink: #161e2e;
+      --amber-soft: rgba(255, 213, 128, 0.15);
+      --green: #34d399;
+      --wa: #25d366;
+      --card: #635bff;
+      --font-brand: "Fraunces", Georgia, serif;
+      --font-ui: "Inter", "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      background:
+        radial-gradient(120% 60% at 50% -10%, rgba(255, 213, 128, 0.12), transparent 60%),
+        var(--bg-outer);
+      color: var(--text-main);
+      font-family: var(--font-ui);
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      justify-content: center;
+    }
+    .page {
+      width: 100%;
+      max-width: 440px;
+      padding: 18px 18px calc(24px + env(safe-area-inset-bottom, 0px));
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    @media (min-width: 541px) {
+      body { padding: 24px 0; }
+      .page {
+        border-radius: 28px;
+        background: linear-gradient(180deg, #1b2436, var(--bg-base));
+        border: 1px solid var(--border-subtle);
+        box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.8);
+        padding: 22px 22px 26px;
+      }
+    }
+    .top { display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: 8px; font-family: var(--font-brand); font-size: 1.05rem; color: var(--text-main); text-decoration: none; }
+    .brand img { border-radius: 6px; }
+    .back { font-size: 0.78rem; color: var(--text-muted); text-decoration: none; }
+    .back:hover { color: var(--text-main); }
+
+    .hero { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 4px 0 2px; }
+    .hero img { filter: drop-shadow(0 8px 24px rgba(255, 213, 128, 0.25)); }
+    h1 { margin: 4px 0 0; font-size: 1.7rem; font-weight: 800; letter-spacing: -0.025em; }
+    .lead { margin: 0; font-size: 0.9rem; line-height: 1.45; color: var(--text-secondary); }
+    .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 4px; }
+    .chip { padding: 3px 9px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; background: rgba(255, 247, 237, 0.08); color: var(--text-secondary); }
+    .chip.is-amber { background: var(--amber-soft); color: var(--amber); }
+
+    .box {
+      padding: 13px 14px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+    }
+    .step-title { display: flex; align-items: center; gap: 8px; margin: 0 0 9px; font-size: 0.86rem; font-weight: 700; }
+    .step-num {
+      width: 22px; height: 22px; flex: none; border-radius: 50%;
+      display: grid; place-items: center;
+      background: var(--amber); color: var(--amber-ink); font-size: 0.72rem; font-weight: 800;
+    }
+    .optional { font-weight: 500; color: var(--text-muted); font-size: 0.74rem; }
+
+    .code-row { display: flex; gap: 8px; }
+    .code-row input {
+      flex: 1; min-width: 0;
+      padding: 11px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(8, 12, 21, 0.6);
+      color: var(--text-main);
+      font: 700 0.92rem var(--font-ui);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .code-row input::placeholder { color: var(--text-muted); font-weight: 500; letter-spacing: 0; text-transform: none; }
+    .code-row input:focus-visible { outline: 2px solid var(--amber); outline-offset: 1px; }
+    .code-row button {
+      padding: 0 14px; border: 0; border-radius: 12px;
+      background: var(--amber-soft); color: var(--amber);
+      font: 700 0.82rem var(--font-ui); cursor: pointer;
+    }
+    .code-row button:hover { background: rgba(255, 213, 128, 0.25); }
+    .code-status { margin: 8px 0 0; font-size: 0.74rem; line-height: 1.4; color: var(--text-muted); min-height: 1.4em; }
+    .code-status.is-ok { color: var(--green); }
+    .code-note { margin: 4px 0 0; font-size: 0.7rem; line-height: 1.4; color: var(--text-muted); }
+
+    .pay { display: flex; flex-direction: column; gap: 10px; }
+    .pay-card {
+      position: relative;
+      padding: 13px 14px;
+      border-radius: 16px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border-subtle);
+      display: flex; flex-direction: column; gap: 8px;
+      animation: rise 0.5s var(--ease) both;
+    }
+    .pay-card:nth-child(2) { animation-delay: 0.08s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .pay-head { display: flex; align-items: center; gap: 10px; }
+    .pay-ico {
+      width: 38px; height: 38px; flex: none; border-radius: 12px;
+      display: grid; place-items: center;
+      background: color-mix(in srgb, var(--c) 18%, transparent);
+      border: 1px solid color-mix(in srgb, var(--c) 35%, transparent);
+      color: var(--c);
+    }
+    .pay-ico svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+    .pay-name { flex: 1; }
+    .pay-name strong { display: block; font-size: 0.92rem; }
+    .pay-name span { font-size: 0.72rem; color: var(--text-muted); }
+    .price { text-align: right; }
+    .price strong { display: block; font-size: 1.15rem; font-weight: 800; }
+    .price s { font-size: 0.72rem; color: var(--text-muted); }
+    .price .with-code { display: none; font-size: 0.66rem; font-weight: 700; color: var(--green); }
+    body.has-code .price .with-code { display: block; }
+    .pay-list { margin: 0; padding-left: 16px; font-size: 0.76rem; line-height: 1.45; color: var(--text-secondary); }
+    .pay-list li + li { margin-top: 2px; }
+    .badge {
+      position: absolute; top: -9px; right: 14px;
+      padding: 2px 8px; border-radius: 999px;
+      background: var(--amber); color: var(--amber-ink);
+      font-size: 0.64rem; font-weight: 800;
+    }
+
+    .btn {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 44px; padding: 10px 14px;
+      border: 0; border-radius: 12px;
+      font: 700 0.86rem var(--font-ui); text-decoration: none; cursor: pointer;
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn:hover { filter: brightness(1.08); }
+    .btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .btn-amber { background: var(--amber); color: var(--amber-ink); }
+    .btn-wa { background: var(--wa); color: #06281a; }
+    .btn-ghost { background: rgba(255, 247, 237, 0.08); color: var(--text-main); }
+    .btn-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+    .after ol { margin: 0; padding-left: 18px; font-size: 0.78rem; line-height: 1.5; color: var(--text-secondary); }
+    .after ol li + li { margin-top: 3px; }
+    .after strong { color: var(--text-main); }
+    .after .btn { margin-top: 10px; }
+
+    .fine { margin: 0; text-align: center; font-size: 0.7rem; line-height: 1.5; color: var(--text-muted); }
+    .fine a { color: var(--text-secondary); }
+
+    @media (prefers-reduced-motion: reduce) { .pay-card { animation: none; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="top">
+      <a class="brand" href="../stories/"><img src="../stories/assets/icon.png" alt="" width="24" height="24" />Faro</a>
+      <a class="back" href="../stories/">← Volver a la presentación</a>
+    </div>
+
+    <header class="hero">
+      <img src="../stories/assets/icon.png" alt="" width="64" height="64" />
+      <h1>Comprar Faro Pro</h1>
+      <p class="lead">La edición completa, ideal para oficinas y grupos: chat tipo walkie-talkie y archivos entre PCs.</p>
+      <div class="chips">
+        <span class="chip is-amber">Pago único</span>
+        <span class="chip">2 computadoras</span>
+        <span class="chip">Reembolso en 7 días</span>
+      </div>
+    </header>
+
+    <!-- Paso 1: código de descuento -->
+    <section class="box" aria-labelledby="t-code">
+      <h2 class="step-title" id="t-code"><span class="step-num">1</span>¿Tienes un código de descuento? <span class="optional">(opcional)</span></h2>
+      <form class="code-row" id="code-form" autocomplete="off">
+        <label for="code" class="visually-hidden" style="position:absolute;left:-9999px">Código de descuento</label>
+        <input id="code" name="code" type="text" inputmode="text" maxlength="32" placeholder="Escribe tu código" spellcheck="false" />
+        <button type="submit">Usar</button>
+      </form>
+      <p class="code-status" id="code-status" aria-live="polite">Si no tienes código, sigue al paso 2.</p>
+      <p class="code-note">Los códigos de descuento solo sirven para Faro Pro, no para la Microsoft Store.</p>
+    </section>
+
+    <!-- Paso 2: forma de pago -->
+    <section aria-labelledby="t-pay">
+      <h2 class="step-title" id="t-pay"><span class="step-num">2</span>Elige cómo pagar</h2>
+      <div class="pay">
+        <article class="pay-card" style="--c: var(--amber)">
+          <span class="badge">Al momento</span>
+          <div class="pay-head">
+            <span class="pay-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5" /><path d="M2.5 10h19M6.5 15h4" /></svg></span>
+            <div class="pay-name"><strong>Tarjeta o PayPal</strong><span>Pago seguro en Gumroad</span></div>
+            <div class="price"><strong>5,99 USD</strong><span class="with-code">menos tu descuento</span></div>
+          </div>
+          <ul class="pay-list">
+            <li>Tarjeta de crédito o débito, PayPal, Apple Pay o Google Pay.</li>
+            <li>Tu clave de licencia llega <strong>al instante</strong> a tu correo.</li>
+          </ul>
+          <a class="btn btn-amber" id="btn-gumroad" href="https://fercholabs.gumroad.com/l/rxrjet" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z" /><path d="M6 6 5 3H2M9 20h.01M18 20h.01" /></svg>
+            Pagar en Gumroad
+          </a>
+        </article>
+
+        <article class="pay-card" style="--c: var(--wa)">
+          <div class="pay-head">
+            <span class="pay-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6" /><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18" /></svg></span>
+            <div class="pay-name"><strong>Transferencia o Deuna</strong><span>Pago directo, por WhatsApp</span></div>
+            <div class="price"><strong>4,99 USD</strong><span class="with-code">menos tu descuento</span></div>
+          </div>
+          <ul class="pay-list">
+            <li>Toca un botón: se abre WhatsApp con tu mensaje (y tu código) ya escrito.</li>
+            <li>Te respondemos con los datos para pagar.</li>
+            <li>Al confirmar el pago, te enviamos tu código <strong>FARO-…</strong> (en menos de 24 h).</li>
+          </ul>
+          <div class="btn-pair">
+            <a class="btn btn-wa" id="btn-transfer" href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z" /></svg>
+              Transferencia
+            </a>
+            <a class="btn btn-wa" id="btn-deuna" href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z" /></svg>
+              Deuna
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Paso 3: activar -->
+    <section class="box after" aria-labelledby="t-after">
+      <h2 class="step-title" id="t-after"><span class="step-num">3</span>Activa tu Faro Pro</h2>
+      <ol>
+        <li>Descarga e instala Faro Pro en tu computadora.</li>
+        <li>En la isla, toca <strong>«Activar Faro Pro»</strong>.</li>
+        <li>Pega tu clave de Gumroad o tu código <strong>FARO-…</strong> y pulsa <strong>«Activar»</strong>.</li>
+      </ol>
+      <a class="btn btn-ghost" href="https://faro-relay.ferisland-41d5a1a3.workers.dev/descargar" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" /></svg>
+        Descargar Faro Pro
+      </a>
+    </section>
+
+    <p class="fine">
+      Una licencia sirve para 2 computadoras. La compra de la Microsoft Store no activa la Pro ni al revés.<br />
+      ¿Dudas? <a href="mailto:fercholabs@outlook.com">fercholabs@outlook.com</a> · <a href="../">Web de Faro</a>
+    </p>
+  </main>
+
+  <script>
+    (function () {
+      // Número de WhatsApp para pagos a mano, con código de país y sin «+» ni espacios (ej.: 5939XXXXXXXX).
+      const WHATSAPP = "593998917057";
+      const GUMROAD = "https://fercholabs.gumroad.com/l/rxrjet";
+
+      const input = document.getElementById("code");
+      const status = document.getElementById("code-status");
+      const gumroad = document.getElementById("btn-gumroad");
+      const transfer = document.getElementById("btn-transfer");
+      const deuna = document.getElementById("btn-deuna");
+
+      const clean = (v) => (v || "").toUpperCase().replace(/[^A-Z0-9_-]/g, "").slice(0, 32);
+
+      function waLink(method, code) {
+        let text = "Hola, quiero comprar Faro Pro pagando con " + method + ".";
+        if (code) text += " Tengo el código de descuento " + code + ".";
+        return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(text);
+      }
+
+      function update(announce) {
+        const code = clean(input.value);
+        input.value = code;
+        gumroad.href = code ? GUMROAD + "?code=" + encodeURIComponent(code) : GUMROAD;
+        transfer.href = waLink("transferencia bancaria", code);
+        deuna.href = waLink("Deuna", code);
+        document.body.classList.toggle("has-code", Boolean(code));
+        if (announce) {
+          status.classList.toggle("is-ok", Boolean(code));
+          status.textContent = code
+            ? "✓ Código " + code + " listo. En Gumroad se descuenta al pagar; por transferencia o Deuna va en tu mensaje."
+            : "Si no tienes código, sigue al paso 2.";
+        }
+      }
+
+      // Permite repartir enlaces con el código ya puesto: .../comprar/?codigo=AMIGOS50
+      const fromUrl = clean(new URLSearchParams(location.search).get("codigo"));
+      if (fromUrl) input.value = fromUrl;
+
+      document.getElementById("code-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        update(true);
+      });
+      input.addEventListener("input", () => update(false));
+      input.addEventListener("change", () => update(true));
+      update(Boolean(fromUrl));
+    })();
+  </script>
+</body>
+</html>

@@ -2558,3 +2558,254 @@ svg {
   .fn-tile { opacity: 1; transform: none; }
   .slide-map.is-active .fn-tile, .fn-detail.is-fresh { animation: none; }
 }
+
+/* ==========================================================================
+   SLIDE 8: STORE O PRO — Pro para equipos y oficinas
+   ========================================================================== */
+
+.edition-for {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.edition-for svg,
+.walkie-head svg,
+.choose-ico svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.edition-card.is-pro .edition-for {
+  color: var(--accent-amber);
+}
+
+.editions-walkie {
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(255, 213, 128, 0.06);
+  border: 1px solid rgba(255, 213, 128, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.walkie-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent-amber);
+}
+
+.walkie-head h3 {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.walkie-chat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.wk-msg,
+.wk-file {
+  max-width: 82%;
+  padding: 4px 9px;
+  border-radius: 10px 10px 10px 3px;
+  font-size: 0.7rem;
+  line-height: 1.3;
+  background: rgba(255, 247, 237, 0.08);
+  color: var(--text-main);
+  opacity: 0;
+  transform: translateY(5px);
+}
+
+.wk-msg.is-me {
+  align-self: flex-end;
+  border-radius: 10px 10px 3px 10px;
+  background: var(--accent-amber-soft);
+}
+
+.wk-file {
+  align-self: flex-end;
+  border-radius: 10px 10px 3px 10px;
+  background: rgba(52, 211, 153, 0.14);
+  color: #a7f3d0;
+}
+
+.slide-editions.is-active .wk-msg,
+.slide-editions.is-active .wk-file {
+  animation: fn-pop 0.45s var(--ease-out) forwards;
+}
+
+.slide-editions.is-active .walkie-chat > :nth-child(1) { animation-delay: 0.3s; }
+.slide-editions.is-active .walkie-chat > :nth-child(2) { animation-delay: 1s; }
+.slide-editions.is-active .walkie-chat > :nth-child(3) { animation-delay: 1.6s; }
+
+.editions-walkie p {
+  margin: 0;
+  font-size: 0.71rem;
+  line-height: 1.4;
+  color: var(--text-secondary);
+}
+
+.editions-walkie p strong {
+  color: var(--text-main);
+}
+
+.editions-choose {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.choose-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 11px;
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.7rem;
+  line-height: 1.3;
+  color: var(--text-secondary);
+}
+
+.choose-row strong {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  white-space: nowrap;
+  background: rgba(255, 247, 237, 0.1);
+  color: var(--text-main);
+}
+
+.choose-row.is-pro strong {
+  background: var(--accent-amber);
+  color: var(--accent-amber-ink);
+}
+
+.choose-ico {
+  color: var(--text-main);
+  display: grid;
+}
+
+.choose-row.is-pro .choose-ico {
+  color: var(--accent-amber);
+}
+
+.choose-note {
+  margin: 0;
+  font-size: 0.64rem;
+  line-height: 1.35;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+@media (max-height: 690px) {
+  .walkie-chat { display: none; }
+  .editions-walkie { padding: 8px 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wk-msg, .wk-file { opacity: 1; transform: none; animation: none !important; }
+}
+
+.slide-editions .slide-lead { margin-top: 4px; }
+.slide-editions .edition-list { gap: 3px; }
+.editions-walkie { gap: 5px; padding: 9px 11px; }
+.wk-msg, .wk-file { padding: 3px 8px; }
+
+/* ==========================================================================
+   SLIDE 9: ELIGE TU FARO (opciones de compra)
+   ========================================================================== */
+
+.slide-cta .cta-layout { justify-content: flex-start; gap: 12px; }
+.slide-cta .cta-head { gap: 4px; }
+.slide-cta .cta-logo { width: 52px; height: 52px; }
+
+.buy-options { display: flex; flex-direction: column; gap: 10px; }
+
+.buy-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 13px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.buy-card.is-pro {
+  background: rgba(255, 213, 128, 0.08);
+  border-color: rgba(255, 213, 128, 0.34);
+}
+
+.buy-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.buy-head h3 { margin: 0; font-size: 0.95rem; font-weight: 800; color: var(--text-main); }
+.buy-head span { font-size: 0.7rem; color: var(--text-muted); }
+.buy-price { font-size: 1.05rem; font-weight: 800; color: var(--text-main); white-space: nowrap; }
+.buy-card.is-pro .buy-price { color: var(--accent-amber); }
+
+.buy-methods {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.buy-methods li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 6px 4px;
+  border-radius: 10px;
+  background: rgba(8, 12, 21, 0.45);
+  font-size: 0.66rem;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.buy-methods b { font-size: 0.74rem; color: var(--text-main); }
+
+.buy-code {
+  margin: 0;
+  padding: 6px 9px;
+  border-radius: 10px;
+  background: rgba(52, 211, 153, 0.1);
+  border: 1px dashed rgba(52, 211, 153, 0.4);
+  font-size: 0.7rem;
+  line-height: 1.35;
+  color: #a7f3d0;
+}
+
+.buy-btn { min-height: 44px; font-size: 0.84rem; }
+
+.cta-share { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: auto; }
+.cta-share .btn-secondary,
+.cta-share .btn-whatsapp { min-height: 42px; padding: 8px 10px; font-size: 0.78rem; }
+
+@media (max-height: 690px) {
+  .slide-cta .cta-logo { display: none; }
+  .buy-card { padding: 9px 10px; gap: 6px; }
+}
+
+#btn-buy-pro svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }

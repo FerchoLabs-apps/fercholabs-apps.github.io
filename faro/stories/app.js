@@ -7,7 +7,8 @@ const FARO_CONFIG = {
   storeUrl: "https://apps.microsoft.com/detail/9P4DD78ZZ1D3",
 
   // Enlace para comprar Faro Pro.
-  proGumroadUrl: "https://faro-relay.ferisland-41d5a1a3.workers.dev/comprar",
+  // Vacío: el botón «Comprar Faro Pro» lleva a la página ../comprar/ (Gumroad, transferencia o Deuna, con código de descuento).
+  proGumroadUrl: "",
 
   // Endpoint público de reseñas aprobadas.
   reviewsApiUrl: "https://faro-relay.ferisland-41d5a1a3.workers.dev/v2/reviews?lang=es&limit=6",
@@ -729,7 +730,7 @@ document.addEventListener("DOMContentLoaded", () => {
         showToast("Enlace copiado. Pégalo en tu PC para descargar Faro.");
         window.setTimeout(() => {
           btnCopyPc.classList.remove("is-copied");
-          copyPcLabel.textContent = "Copiar enlace para abrir en mi PC";
+          copyPcLabel.textContent = "Copiar enlace";
         }, 2800);
       } else {
         showToast("No se pudo copiar automáticamente. Usa el botón de Microsoft Store.");
