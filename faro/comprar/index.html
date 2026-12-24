@@ -128,6 +128,9 @@
     .code-status { margin: 8px 0 0; font-size: 0.74rem; line-height: 1.4; color: var(--text-muted); min-height: 1.4em; }
     .code-status.is-ok { color: var(--green); }
     .code-note { margin: 4px 0 0; font-size: 0.7rem; line-height: 1.4; color: var(--text-muted); }
+    .code-note strong { color: var(--text-secondary); }
+    .price .with-code.is-muted { color: var(--text-muted); }
+    body.has-code .pay-card.is-discount { border-color: rgba(37, 211, 102, 0.55); box-shadow: 0 0 0 1px rgba(37, 211, 102, 0.25), 0 10px 28px -14px var(--wa); }
 
     .pay { display: flex; flex-direction: column; gap: 10px; }
     .pay-card {
@@ -220,7 +223,7 @@
         <button type="submit">Usar</button>
       </form>
       <p class="code-status" id="code-status" aria-live="polite">Si no tienes código, sigue al paso 2.</p>
-      <p class="code-note">Los códigos de descuento solo sirven para Faro Pro, no para la Microsoft Store.</p>
+      <p class="code-note">Los códigos de descuento solo aplican pagando <strong>por transferencia o Deuna</strong>, y solo para Faro Pro (no para la Microsoft Store).</p>
     </section>
 
     <!-- Paso 2: forma de pago -->
@@ -232,7 +235,7 @@
           <div class="pay-head">
             <span class="pay-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5" /><path d="M2.5 10h19M6.5 15h4" /></svg></span>
             <div class="pay-name"><strong>Tarjeta o PayPal</strong><span>Pago seguro en Gumroad</span></div>
-            <div class="price"><strong>5,99 USD</strong><span class="with-code">menos tu descuento</span></div>
+            <div class="price"><strong>5,99 USD</strong><span class="with-code is-muted">sin descuento</span></div>
           </div>
           <ul class="pay-list">
             <li>Tarjeta de crédito o débito, PayPal, Apple Pay o Google Pay.</li>
@@ -244,7 +247,7 @@
           </a>
         </article>
 
-        <article class="pay-card" style="--c: var(--wa)">
+        <article class="pay-card is-discount" style="--c: var(--wa)">
           <div class="pay-head">
             <span class="pay-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6" /><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18" /></svg></span>
             <div class="pay-name"><strong>Transferencia o Deuna</strong><span>Pago directo, por WhatsApp</span></div>
@@ -312,14 +315,15 @@
       function update(announce) {
         const code = clean(input.value);
         input.value = code;
-        gumroad.href = code ? GUMROAD + "?code=" + encodeURIComponent(code) : GUMROAD;
+        // El descuento solo aplica por transferencia o Deuna: Gumroad siempre a precio normal.
+        gumroad.href = GUMROAD;
         transfer.href = waLink("transferencia bancaria", code);
         deuna.href = waLink("Deuna", code);
         document.body.classList.toggle("has-code", Boolean(code));
         if (announce) {
           status.classList.toggle("is-ok", Boolean(code));
           status.textContent = code
-            ? "✓ Código " + code + " listo. En Gumroad se descuenta al pagar; por transferencia o Deuna va en tu mensaje."
+            ? "✓ Código " + code + " listo. Paga por transferencia o Deuna (paso 2): el código va en tu mensaje y te cobramos con descuento."
             : "Si no tienes código, sigue al paso 2.";
         }
       }
