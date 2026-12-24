@@ -900,7 +900,7 @@ kbd {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1280 / 662;
+  aspect-ratio: 16 / 9;
   border-radius: 14px;
   background: var(--stage-edge);
   box-shadow: var(--shadow);
