@@ -4,7 +4,7 @@
    ========================================================================== */
 const FARO_CONFIG = {
   // Enlace oficial de Faro en Microsoft Store.
-  storeUrl: "https://apps.microsoft.com/detail/9P4DD78ZZ1D3",
+  storeUrl: "https://apps.microsoft.com/detail/9P4DD78ZZ1D3?cid=presentacion",
 
   // Enlace para comprar Faro Pro.
   // Vacío: el botón «Comprar Faro Pro» lleva a la página ../comprar/ (Gumroad, transferencia o Deuna, con código de descuento).
@@ -746,7 +746,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (navigator.share) {
         try {
           await navigator.share({
-            title: "Faro — Isla dinámica para Windows 10 y 11",
+            title: "Faro — Isla flotante para Windows 10 y 11",
             text: FARO_CONFIG.shareMessage,
             url: shareUrl
           });

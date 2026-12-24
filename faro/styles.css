@@ -1076,7 +1076,7 @@ kbd {
   }
 }
 
-.windows-notice strong,.windows-notice a {
+.windows-notice strong,.windows-notice a,.download-note a {
   color: var(--on-navy);
 }
 
@@ -1586,6 +1586,7 @@ kbd {
 }
 
 .edition-list {
+  align-content: start;
   display: grid;
   gap: 12px;
   margin: 0;
@@ -1629,6 +1630,20 @@ kbd {
   gap: 10px;
   padding-top: 8px;
   border-top: 1px solid var(--line);
+}
+
+.edition-pay {
+  margin: 0;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.55;
+}
+
+.edition-pay a {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .edition-check {
@@ -1696,6 +1711,193 @@ kbd {
 
 .button-gold:hover {
   background: var(--gold-hover);
+}
+
+.editions-compare {
+  margin-top: 28px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: .92rem;
+}
+
+.compare-table thead th {
+  padding: 18px 22px;
+  text-align: left;
+  font-size: .82rem;
+  font-weight: 800;
+  letter-spacing: .02em;
+  color: var(--muted);
+  background: var(--surface-soft);
+  border-bottom: 1px solid var(--line);
+}
+
+.compare-table thead th:first-child {
+  width: 52%;
+}
+
+.compare-table thead th:nth-child(2),
+.compare-table thead th:nth-child(3) {
+  width: 24%;
+}
+
+.compare-table thead th.is-pro-col {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--gold) 18%, var(--surface-soft));
+}
+
+:root[data-theme="dark"] .compare-table thead th.is-pro-col {
+  color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 14%, var(--surface-soft));
+}
+
+.compare-table tbody th,
+.compare-table tbody td {
+  padding: 15px 22px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+.compare-table tbody tr:last-child th,
+.compare-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.compare-table tbody th {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.compare-table tbody td {
+  color: var(--muted);
+}
+
+.compare-table tbody td.is-pro-col {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--gold) 6%, transparent);
+}
+
+.cmp-yes {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.cmp-yes::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--emphasis);
+}
+
+:root[data-theme="dark"] .cmp-yes::before {
+  background: var(--gold);
+}
+
+.cmp-no {
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.cmp-note {
+  display: inline-block;
+  font-size: .84rem;
+  color: var(--muted);
+}
+
+@media (max-width: 720px) {
+  .editions-compare {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+
+  .compare-table,
+  .compare-table tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .compare-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .compare-table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+  }
+
+  .compare-table tbody tr:last-child {
+    margin-bottom: 0;
+  }
+
+  .compare-table tbody th {
+    grid-column: 1 / -1;
+    padding: 0 0 10px;
+    border-bottom: 1px solid var(--line);
+    font-size: .92rem;
+  }
+
+  .compare-table tbody td {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 4px 0 0;
+    border-bottom: 0;
+    font-size: .86rem;
+    min-width: 0;
+  }
+
+  .compare-table tbody td.is-pro-col {
+    padding: 6px 10px;
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--gold) 10%, var(--surface-soft));
+  }
+
+  .compare-table tbody td::before {
+    content: attr(data-col);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .02em;
+    color: var(--muted);
+  }
+
+  .compare-table tbody td.is-pro-col::before {
+    color: var(--emphasis);
+  }
+
+  :root[data-theme="dark"] .compare-table tbody td.is-pro-col::before {
+    color: var(--gold);
+  }
 }
 
 .editions-note {

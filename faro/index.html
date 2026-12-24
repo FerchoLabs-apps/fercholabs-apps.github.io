@@ -39,8 +39,8 @@
         theme === "dark" ? "#161e2e" : "#f7f6f2";
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=azul">
-  <script defer src="app.js?v=portapapeles"></script>
+  <link rel="stylesheet" href="styles.css?v=pro5">
+  <script defer src="app.js?v=store13"></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -148,7 +148,7 @@
             <button class="module-tab" id="tab-sistema" role="tab" aria-selected="false" aria-controls="module-panel" tabindex="-1" data-module="sistema">Sistema</button>
           </div>
           <div class="module-panel" id="module-panel" role="tabpanel" aria-labelledby="tab-musica" tabindex="0">
-            <div class="module-copy"><p class="module-count" id="module-count">01 / 08</p><h3 id="module-title">Tu música también tiene su lugar.</h3><p id="module-description">Controla lo que escuchas sin cambiar de ventana. Sigue la letra sincronizada y deja que el visualizador acompañe el ritmo.</p><ul id="module-points"><li>Spotify, Apple Music, YouTube Music y reproductores locales</li><li>Letras sincronizadas y visualizador en tiempo real</li><li>Volumen con la rueda del mouse sobre la isla</li></ul></div>
+            <div class="module-copy"><p class="module-count" id="module-count">01 / 08</p><h3 id="module-title">Tu música también tiene su lugar.</h3><p id="module-description">Controla lo que escuchas sin cambiar de ventana. Sigue la letra sincronizada y deja que el visualizador acompañe el ritmo.</p><ul id="module-points"><li>Spotify, Apple Music, YouTube Music y reproductores locales</li><li>Letras sincronizadas, también palabra por palabra, y visualizador en tiempo real</li><li>Volumen con la rueda del mouse sobre la isla, también sin música</li></ul></div>
             <figure class="image-slot module-image" data-image="img/modulo-musica.png?v=2" aria-label="Captura del módulo Música y Letras"><div class="image-fallback"><span class="placeholder-glyph" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="17" width="56" height="45" rx="7"/><path d="M12 49 27 36l11 10 9-7 21 18M53 29h.1"/></svg></span><span>Captura del módulo</span><code>img/modulo-musica.png?v=2</code></div></figure>
           </div>
         </div>
@@ -177,9 +177,10 @@
           <article class="feature-card">
             <h3>Música y sonido</h3>
             <ul>
-              <li>Rueda del mouse sobre la isla: sube o baja el volumen mientras suena música</li>
+              <li>Rueda del mouse sobre la isla: sube o baja el volumen, también sin música</li>
               <li>Controla Spotify, Apple Music, YouTube Music, el navegador y reproductores locales</li>
-              <li>Letra sincronizada en la isla, con «Otra versión» y ajuste si va tarde o pronto</li>
+              <li>Letra sincronizada por línea en la isla, con «Otra versión» y ajuste si va tarde o pronto</li>
+              <li>Letras palabra por palabra, cuando la canción las tiene</li>
               <li>Visualizador que se mueve con el sonido e indicador al cambiar el volumen</li>
               <li>Cambia la salida de audio sin abrir la configuración de Windows</li>
             </ul>
@@ -200,7 +201,7 @@
               <li>Une, divide, gira, reordena, comprime y pon contraseña a tus PDF</li>
               <li>Convierte imágenes (PNG, JPG, WEBP, ICO), audio y vídeo</li>
               <li>Recorta audio y vídeo, y sube el volumen de lo que suena bajo</li>
-              <li>Transcribe voz a texto en tu equipo (el modelo se descarga una sola vez)</li>
+              <li>Transcribe audio y vídeo a texto en tu equipo (el modelo se descarga una sola vez)</li>
             </ul>
           </article>
           <article class="feature-card">
@@ -226,7 +227,7 @@
               <li>Traduce una zona de la pantalla <span class="keys">(<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>)</span> o un texto de hasta 5 000 caracteres</li>
               <li>Al copiar algo en otro idioma, la isla te ofrece traducirlo</li>
               <li>Español e inglés sin conexión; portugués, francés, alemán e italiano descargables</li>
-              <li>DeepL o Microsoft con tu propia clave, si la tienes</li>
+              <li>DeepL, Microsoft o Google con tu propia clave, si la tienes</li>
             </ul>
           </article>
           <article class="feature-card">
@@ -244,6 +245,7 @@
               <li>Pomodoro con descansos a pantalla completa y pausa si te levantas</li>
               <li>Minimiza las apps que te distraen durante un foco</li>
               <li>Recordatorios de agua con registro del día y de la semana</li>
+              <li>Pausas activas: avisos para levantarte y ejercicios guiados (ya en Faro Store; en Faro Pro, con la próxima versión)</li>
               <li>Bloquea sitios web mientras dura el foco <span class="pro-tag">Pro</span></li>
             </ul>
           </article>
@@ -261,6 +263,7 @@
             <ul>
               <li>Historial con buscador de lo que copias, texto e imágenes, y copias fijadas</li>
               <li>Ignora lo que copias en las apps que tú digas</li>
+              <li>Protege tus notas y lo que copias con un PIN: se guardan cifrados en tu equipo</li>
               <li>Cambia mayúsculas, ordena JSON, cuenta palabras y crea códigos QR</li>
               <li>Barra de comandos: busca acciones y calcula <span class="keys">(<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>K</kbd>)</span></li>
             </ul>
@@ -273,7 +276,7 @@
               <li>Wi-Fi, Bluetooth, tema oscuro, bloquear, suspender, reiniciar o apagar</li>
               <li>Avisos de cargador, batería baja, Wi-Fi, mayúsculas y auriculares</li>
               <li>Luz cuando una app usa el micrófono o la cámara, con botón «Silenciar»</li>
-              <li>Batería del mouse, el teclado y los auriculares compatibles <span class="pro-tag">Pro</span></li>
+              <li>Batería del mouse, el teclado y los auriculares compatibles</li>
             </ul>
           </article>
           <article class="feature-card">
@@ -282,6 +285,7 @@
               <li>Mensajes cifrados entre equipos con Faro Pro, uno a uno o en grupo <span class="pro-tag">Pro</span></li>
               <li>Funciona por Internet y también por tu red local, aunque falle la conexión <span class="pro-tag">Pro</span></li>
               <li>Invitas a tus contactos con un código, sin crear cuentas <span class="pro-tag">Pro</span></li>
+              <li>También puedes cerrar tus conversaciones con el PIN <span class="pro-tag">Pro</span></li>
             </ul>
           </article>
         </div>
@@ -297,7 +301,7 @@
         <div class="section-heading">
           <div>
             <h2 id="pets-title">Mascotas que te acompañan.</h2>
-            <p>Elige entre 21 mascotas chibi que reaccionan a tu música, tus pausas, el agua y tus avisos. A veces hasta salen a pasear fuera de la isla.</p>
+            <p>Elige entre 23 mascotas chibi que reaccionan a tu música, tus pausas, el agua y tus avisos. A veces hasta salen a pasear fuera de la isla.</p>
           </div>
         </div>
         <div class="pet-gallery" role="group" aria-label="Vista previa de las mascotas de Faro">
@@ -321,7 +325,7 @@
       </div>
     </section>
 
-    <section class="section privacy-section" id="privacidad" aria-labelledby="privacy-title"><div class="container privacy-grid"><div class="privacy-copy"><h2 id="privacy-title">Presente cuando lo necesitas. Invisible cuando no.</h2><p>En Modo Fantasma, Faro se vuelve translúcida y deja pasar los clics a las ventanas de atrás. Las notificaciones siguen siendo legibles para que no pierdas lo importante.</p><div class="privacy-rule"></div><h3>Tu espacio sigue siendo tuyo.</h3><p>Conversiones, capturas, OCR y traducción se procesan en tu equipo: español-inglés viene incluido y puedes descargar portugués, francés, alemán e italiano, o usar DeepL o Microsoft con clave propia. El envío rápido al móvil usa tu misma red Wi-Fi, sin subir archivos a la nube. Algunas funciones opcionales, como letras y clima, pueden necesitar conexión.</p><a class="inline-link" href="#preguntas">Cómo funciona la privacidad</a></div><div class="privacy-visual"><figure class="image-slot ghost-image" data-image="img/modo-fantasma.png" aria-label="Captura del Modo Fantasma"><div class="image-fallback"><span class="placeholder-glyph" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="17" width="56" height="45" rx="7"/><path d="M12 49 27 36l11 10 9-7 21 18M53 29h.1"/></svg></span><span>Faro en Modo Fantasma</span><code>img/modo-fantasma.png</code></div></figure><figure class="ghost-video"><video id="ghost-video" muted loop playsinline controls preload="none" width="1280" height="662" poster="video/poster-web-1280.jpg" aria-describedby="ghost-video-caption"><source src="video/faro-modo-fantasma-web-1280.mp4" type="video/mp4"></video><figcaption id="ghost-video-caption">Así se ve en uso: la isla se vuelve translúcida y los clics llegan a la ventana de atrás. Vídeo sin sonido.</figcaption></figure><div class="privacy-visual-foot"><span>Menos interrupciones</span><span>Más espacio para ti</span></div></div></div></section>
+    <section class="section privacy-section" id="privacidad" aria-labelledby="privacy-title"><div class="container privacy-grid"><div class="privacy-copy"><h2 id="privacy-title">Presente cuando lo necesitas. Invisible cuando no.</h2><p>En Modo Fantasma, Faro se vuelve translúcida y deja pasar los clics a las ventanas de atrás. Las notificaciones siguen siendo legibles para que no pierdas lo importante.</p><div class="privacy-rule"></div><h3>Tu espacio sigue siendo tuyo.</h3><p>Conversiones, capturas, OCR y traducción se procesan en tu equipo: español-inglés viene incluido y puedes descargar portugués, francés, alemán e italiano, o usar DeepL, Microsoft o Google con clave propia. El envío rápido al móvil usa tu misma red Wi-Fi, sin subir archivos a la nube. Algunas funciones opcionales, como letras y clima, pueden necesitar conexión.</p><a class="inline-link" href="#preguntas">Cómo funciona la privacidad</a></div><div class="privacy-visual"><figure class="image-slot ghost-image" data-image="img/modo-fantasma.png" aria-label="Captura del Modo Fantasma"><div class="image-fallback"><span class="placeholder-glyph" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="17" width="56" height="45" rx="7"/><path d="M12 49 27 36l11 10 9-7 21 18M53 29h.1"/></svg></span><span>Faro en Modo Fantasma</span><code>img/modo-fantasma.png</code></div></figure><figure class="ghost-video"><video id="ghost-video" muted loop playsinline controls preload="none" width="1280" height="662" poster="video/poster-web-1280.jpg" aria-describedby="ghost-video-caption"><source src="video/faro-modo-fantasma-web-1280.mp4" type="video/mp4"></video><figcaption id="ghost-video-caption">Así se ve en uso: la isla se vuelve translúcida y los clics llegan a la ventana de atrás. Vídeo sin sonido.</figcaption></figure><div class="privacy-visual-foot"><span>Menos interrupciones</span><span>Más espacio para ti</span></div></div></div></section>
 
     <section class="section editions-section" id="ediciones" aria-labelledby="ediciones-title">
       <div class="container">
@@ -343,13 +347,14 @@
               <span class="edition-badge">Microsoft Store</span>
             </div>
             <ul class="edition-list">
-              <li>Isla flotante (cápsula o notch), clima, música y letras sincronizadas</li>
-              <li>Capturas con OCR local, traducción en tu equipo y DeepL o Microsoft con clave propia</li>
-              <li>Grabación de pantalla, conversor de archivos, firma de PDF, Pomodoro, agua, notas, portapapeles, envío al celular por QR y 21 mascotas</li>
-              <li>Instalación y actualizaciones gestionadas por Microsoft Store</li>
+              <li>Isla flotante (cápsula o notch), clima, música y letras sincronizadas, también palabra por palabra</li>
+              <li>Capturas con OCR local y traducción en tu equipo, o con tu clave de DeepL, Microsoft o Google</li>
+              <li>Grabación con láser, foco y lápiz, conversor de archivos, transcripción y firma de PDF</li>
+              <li>Pausas activas, Pomodoro, agua, notas, portapapeles, PIN, envío al celular por QR y 23 mascotas</li>
+              <li>Instalación y actualizaciones gestionadas por Microsoft Store, donde se llama «Faro Island»</li>
             </ul>
             <div class="edition-actions">
-              <a class="button button-secondary" href="https://apps.microsoft.com/detail/9P4DD78ZZ1D3" target="_blank" rel="noopener noreferrer">Ver en Microsoft Store</a>
+              <a class="button button-secondary" href="https://apps.microsoft.com/detail/9P4DD78ZZ1D3?cid=web" target="_blank" rel="noopener noreferrer">Ver en Microsoft Store</a>
             </div>
           </article>
 
@@ -359,17 +364,20 @@
                 <h3>Faro Pro</h3>
                 <p class="edition-price">5,99 USD <span>· pago único · 2 equipos</span></p>
               </div>
-              <span class="edition-badge edition-badge-pro">Edición completa</span>
+              <span class="edition-badge edition-badge-pro">Oficinas y varias PC</span>
             </div>
             <ul class="edition-list">
-              <li>Todo lo de Faro Store, y además lo que la Store no permite:</li>
-              <li>Walkie-Talkie: mensajes cifrados por Internet o red local, y archivos de hasta 4 GiB en la misma red, entre equipos con Faro Pro</li>
-              <li>Bloqueador de sitios (<code>hosts</code>), batería de periféricos, instalador propio, actualizaciones automáticas y activación por código (también sin internet)</li>
+              <li>Mensajes cifrados entre computadoras con Faro Pro, uno a uno o en grupo, por Internet o por la red de tu oficina</li>
+              <li>Archivos de hasta 4 GiB entre computadoras de la misma red, sin pasar por la nube</li>
+              <li>Bloqueo de sitios web mientras dura el foco</li>
+              <li>Música, OCR, traducción, grabación, conversor, transcripción, firma de PDF, notas y 23 mascotas, como en Faro Store</li>
+              <li>Instalador propio, actualizaciones automáticas y activación por código (también sin internet)</li>
             </ul>
             <div class="edition-actions">
               <a class="button button-primary" href="https://faro-relay.ferisland-41d5a1a3.workers.dev/comprar" target="_blank" rel="noopener noreferrer">Comprar Faro Pro (5,99 USD)</a>
               <a class="button button-secondary" href="https://faro-relay.ferisland-41d5a1a3.workers.dev/descargar">Descargar Faro Pro</a>
             </div>
+            <p class="edition-pay">Reembolso en 7 días. ¿Pagas por transferencia o Deuna, o tienes un código de descuento? <a href="comprar/">Cómpralo por 4,99 USD</a></p>
             <!-- Cambiar versión, fecha, resultado, enlace y código en cada publicación de Faro Pro. -->
             <div class="edition-check">
               <p><strong>Comprueba el instalador.</strong> Versión 1.3.5, analizada el 22 de diciembre de 2026 con 69 antivirus: ninguno la marcó. <a href="https://www.virustotal.com/gui/file/124656cce71663211150487c1aea39086f5afda053560a2954d9f0192bf71a1d/detection" target="_blank" rel="noopener noreferrer">Ver el informe público</a></p>
@@ -383,7 +391,83 @@
           </article>
         </div>
 
-        <p class="editions-note">¿Por qué existen dos ediciones? La Microsoft Store solo admite aplicaciones dentro de sus límites técnicos. Faro Pro necesita su propio instalador, actualizaciones propias y acceso directo a la red local para conectar equipos con Faro Pro.</p>
+        <div class="editions-compare">
+          <table class="compare-table">
+            <caption class="visually-hidden">Comparativa entre Faro Store y Faro Pro</caption>
+            <thead>
+              <tr>
+                <th scope="col">Función</th>
+                <th scope="col">Faro Store</th>
+                <th scope="col" class="is-pro-col">Faro Pro</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Música con letras, capturas con OCR, traducción en tu equipo, conversor, firma de PDF, Pomodoro, agua, notas, portapapeles y 23 mascotas</th>
+                <td data-col="Faro Store"><span class="cmp-yes">Incluido</span></td>
+                <td data-col="Faro Pro" class="is-pro-col"><span class="cmp-yes">Incluido</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Grabación con láser, foco y lápiz, y transcripción de audio y vídeo a texto</th>
+                <td data-col="Faro Store"><span class="cmp-yes">Incluido</span></td>
+                <td data-col="Faro Pro" class="is-pro-col"><span class="cmp-yes">Incluido</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Batería del mouse, el teclado y los auriculares compatibles</th>
+                <td data-col="Faro Store"><span class="cmp-yes">Incluido</span></td>
+                <td data-col="Faro Pro" class="is-pro-col"><span class="cmp-yes">Incluido</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Letras palabra por palabra, cuando la canción las tiene</th>
+                <td data-col="Faro Store"><span class="cmp-yes">Incluido</span></td>
+                <td data-col="Faro Pro" class="is-pro-col"><span class="cmp-yes">Incluido</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Traducción con tu propia clave de DeepL, Microsoft o Google</th>
+                <td data-col="Faro Store"><span class="cmp-yes">Incluido</span></td>
+                <td data-col="Faro Pro" class="is-pro-col"><span class="cmp-yes">Incluido</span></td>
+              </tr>
+              <tr>
+                <th scope="row">PIN para proteger Notas y Portapapeles</th>
+                <td data-col="Faro Store"><span class="cmp-yes">Incluido</span></td>
+                <td data-col="Faro Pro" class="is-pro-col"><span class="cmp-yes">Incluido</span> <span class="cmp-note">(también Mensajes)</span></td>
+              </tr>
+              <!-- Al publicar Faro Pro 1.4.0: poner «Incluido» en la columna Pro y quitar los otros dos avisos de «próxima versión». -->
+              <tr>
+                <th scope="row">Pausas activas con ejercicios guiados</th>
+                <td data-col="Faro Store"><span class="cmp-yes">Incluido</span></td>
+                <td data-col="Faro Pro" class="is-pro-col">En la próxima versión</td>
+              </tr>
+              <tr>
+                <th scope="row">Mensajes cifrados entre computadoras (Walkie-Talkie)</th>
+                <td data-col="Faro Store"><span class="cmp-no">No incluido</span></td>
+                <td data-col="Faro Pro" class="is-pro-col"><span class="cmp-yes">Incluido</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Archivos de hasta 4 GiB entre computadoras de la misma red</th>
+                <td data-col="Faro Store"><span class="cmp-no">No incluido</span></td>
+                <td data-col="Faro Pro" class="is-pro-col"><span class="cmp-yes">Incluido</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Bloquear sitios web durante el Pomodoro</th>
+                <td data-col="Faro Store"><span class="cmp-no">No incluido</span> <span class="cmp-note">(minimiza apps)</span></td>
+                <td data-col="Faro Pro" class="is-pro-col"><span class="cmp-yes">Incluido</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Actualizaciones</th>
+                <td data-col="Faro Store">Microsoft Store</td>
+                <td data-col="Faro Pro" class="is-pro-col">Propias de Faro</td>
+              </tr>
+              <tr>
+                <th scope="row">Equipos y precio</th>
+                <td data-col="Faro Store">3,99 USD con prueba gratis de 7 días (equipos: según las reglas de Microsoft)</td>
+                <td data-col="Faro Pro" class="is-pro-col">5,99 USD, pago único, 2 equipos, reembolso en 7 días</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="editions-note">¿Por qué existen dos ediciones? Las herramientas de cada día están en las dos. Faro Store se instala y se actualiza desde Microsoft Store. Faro Pro añade los mensajes, el envío de archivos por la red local y el bloqueo de sitios, que necesitan su propio instalador y más acceso a tu equipo y a tu red.</p>
       </div>
     </section>
 
@@ -403,19 +487,19 @@
       </div>
     </section>
 
-    <section class="section faq-section" id="preguntas" aria-labelledby="faq-title"><div class="container faq-grid"><div><h2 id="faq-title">Lo que quizá quieras saber.</h2><p>Respuestas breves antes de hacerle sitio a Faro en tu escritorio.</p></div><div class="faq-list"><details><summary>¿En qué versiones de Windows funciona?</summary><p>Faro está disponible para Windows 10 y Windows 11.</p></details><details><summary>¿Si compro Faro en Microsoft Store puedo usar Faro Pro?</summary><p>No. Faro Store y Faro Pro son ediciones distintas e independientes: una compra en Microsoft Store no activa Faro Pro ni al revés.</p></details><details><summary>¿Puedo elegir la forma y el aspecto de la isla?</summary><p>Sí. Puedes usar el modo cápsula o notch, elegir tema Claro u Oscuro y fijar las pestañas que más usas.</p></details><details><summary>¿Mis archivos se suben a internet?</summary><p>La conversión de archivos, las capturas, el OCR y la traducción local (español-inglés incluido; portugués, francés, alemán e italiano descargables) se procesan en tu equipo. Al enviar un archivo al móvil por QR, la transferencia se hace en la misma red Wi-Fi. Letras, clima, la descarga opcional de idiomas o la traducción con tu propia clave de DeepL o Microsoft usan conexión cuando activas esas funciones.</p></details><details><summary>¿Cómo abro la barra de comandos?</summary><p>Presiona <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>K</kbd>.</p></details><details><summary>¿Está disponible en español e inglés?</summary><p>Sí. Faro incluye ambos idiomas.</p></details></div></div></section>
+    <section class="section faq-section" id="preguntas" aria-labelledby="faq-title"><div class="container faq-grid"><div><h2 id="faq-title">Lo que quizá quieras saber.</h2><p>Respuestas breves antes de hacerle sitio a Faro en tu escritorio.</p></div><div class="faq-list"><details><summary>¿En qué versiones de Windows funciona?</summary><p>Faro está disponible para Windows 10 y Windows 11.</p></details><details><summary>¿Si compro Faro en Microsoft Store puedo usar Faro Pro?</summary><p>No. Faro Store y Faro Pro son ediciones distintas e independientes: una compra en Microsoft Store no activa Faro Pro ni al revés.</p></details><details><summary>¿Puedo elegir la forma y el aspecto de la isla?</summary><p>Sí. Puedes usar el modo cápsula o notch, elegir tema Claro u Oscuro y fijar las pestañas que más usas.</p></details><details><summary>¿Mis archivos se suben a internet?</summary><p>La conversión de archivos, las capturas, el OCR y la traducción local (español-inglés incluido; portugués, francés, alemán e italiano descargables) se procesan en tu equipo. Al enviar un archivo al móvil por QR, la transferencia se hace en la misma red Wi-Fi. Letras, clima, la descarga opcional de idiomas o la traducción con tu propia clave de DeepL, Microsoft o Google usan conexión cuando activas esas funciones. En Faro Pro, con la traducción en «Automático», lo que no se pueda traducir en tu equipo ni con tus claves se envía a Google; para evitarlo, elige el traductor local en Ajustes › Traducción.</p></details><details><summary>¿Cómo abro la barra de comandos?</summary><p>Presiona <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>K</kbd>.</p></details><details><summary>¿Está disponible en español e inglés?</summary><p>Sí. Faro incluye ambos idiomas.</p></details></div></div></section>
 
     <section class="section download-section" id="descargar" aria-labelledby="download-title">
       <div class="container download-inner">
         <div>
           <h2 id="download-title">Hazle un lugar a Faro.</h2>
-          <p>Para Windows 10 y 11. Elige Microsoft Store (3,99 USD con prueba gratis) o Faro Pro (5,99 USD, pago único para 2 equipos).</p>
+          <p>Para Windows 10 y 11. Elige Microsoft Store (3,99 USD con prueba gratis de 7 días) o Faro Pro (5,99 USD, pago único para 2 equipos y reembolso en 7 días).</p>
         </div>
         <div class="download-options">
-          <a class="button button-light" id="store-link" href="https://apps.microsoft.com/detail/9P4DD78ZZ1D3" target="_blank" rel="noopener noreferrer">Microsoft Store · 3,99 USD (prueba gratis)</a>
+          <a class="button button-light" id="store-link" href="https://apps.microsoft.com/detail/9P4DD78ZZ1D3?cid=web" target="_blank" rel="noopener noreferrer">Microsoft Store · 3,99 USD (prueba gratis)</a>
           <a class="button button-gold" id="buy-pro-link" href="https://faro-relay.ferisland-41d5a1a3.workers.dev/comprar" target="_blank" rel="noopener noreferrer">Comprar Faro Pro · 5,99 USD</a>
           <a class="button button-outline" id="direct-link" href="https://faro-relay.ferisland-41d5a1a3.workers.dev/descargar">Descargar Faro Pro</a>
-          <p class="download-note">Faro Pro se activa con la clave que recibes al comprar.</p>
+          <p class="download-note">Faro Pro se activa con la clave que recibes al comprar. Por transferencia o Deuna cuesta 4,99 USD: <a href="comprar/">ver formas de pago</a>.</p>
         </div>
         <div class="windows-notice" id="pantalla-azul">
           <h3>¿Te sale una pantalla azul que dice «Windows protegió su PC»?</h3>

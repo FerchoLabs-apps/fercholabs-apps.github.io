@@ -6,7 +6,7 @@ const modules = {
     number: "01 / 08",
     title: "Tu música también tiene su lugar.",
     description: "Controla lo que escuchas sin cambiar de ventana. Sigue la letra sincronizada y deja que el visualizador acompañe el ritmo.",
-    points: ["Spotify, Apple Music, YouTube Music y reproductores locales", "Letras sincronizadas y visualizador en tiempo real", "Volumen con la rueda del mouse sobre la isla"],
+    points: ["Spotify, Apple Music, YouTube Music y reproductores locales", "Letras sincronizadas, también palabra por palabra, y visualizador en tiempo real", "Volumen con la rueda del mouse sobre la isla, también sin música"],
     image: "img/modulo-musica.png?v=2",
     alt: "Módulo Música y Letras de Faro"
   },
@@ -14,7 +14,7 @@ const modules = {
     number: "02 / 08",
     title: "Suelta un archivo. Sigue con lo tuyo.",
     description: "Arrastra archivos a la isla y conviértelos sin interrumpir tu trabajo. Faro se encarga del proceso en tu equipo.",
-    points: ["Imágenes, PDF, documentos de Office y multimedia", "Conversión local con arrastrar y soltar"],
+    points: ["Imágenes, PDF, documentos de Office y multimedia", "Conversión local con arrastrar y soltar", "Transcripción de audio y vídeo a texto en tu equipo"],
     image: "img/modulo-conversor.png",
     alt: "Conversor de archivos de Faro"
   },
@@ -23,8 +23,8 @@ const modules = {
     title: "De la pantalla a una idea útil.",
     description: "Recorta, extrae texto con OCR local, traduce en tu equipo y graba la pantalla con controles flotantes.",
     points: [
-      "Traducción en el equipo (español-inglés incluido; portugués, francés, alemán e italiano descargables) y DeepL o Microsoft con clave propia",
-      "Lectura de QR, cuentagotas de color y grabación sin salir de tu flujo"
+      "Traducción en el equipo (español-inglés incluido; portugués, francés, alemán e italiano descargables) y DeepL, Microsoft o Google con clave propia",
+      "Lectura de QR, cuentagotas de color y grabación con láser, foco y lápiz"
     ],
     image: "img/modulo-captura.png",
     alt: "Herramientas de captura, OCR y traducción de Faro"
@@ -57,7 +57,7 @@ const modules = {
     number: "07 / 08",
     title: "Anótalo antes de que se escape.",
     description: "Escribe notas rápidas, mira el calendario mensual y crea recordatorios locales desde el mismo lugar.",
-    points: ["Notas siempre a mano", "Calendario y recordatorios locales"],
+    points: ["Notas siempre a mano, con PIN si quieres protegerlas", "Calendario y recordatorios locales"],
     image: "img/modulo-notas.png?v=2",
     alt: "Notas y calendario de Faro"
   },
