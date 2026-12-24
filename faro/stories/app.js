@@ -14,7 +14,7 @@ const FARO_CONFIG = {
 
   // Mensaje que se precarga al compartir por WhatsApp
   shareMessage:
-    "Mira Faro, una isla dinámica de productividad para Windows 10 y 11 (OCR local, traducción, grabación y compañeros animados):",
+    "Mira Faro: más de 15 herramientas en una isla para Windows 10 y 11 (captura y OCR, traducción, grabación, conversor de archivos, firma de PDF, karaoke y compañeros). Pruébala gratis 7 días:",
 
   // Opcional: coloca aquí tus capturas o GIFs reales en assets/demos/
   // Si dejas "" (vacío), se mostrará la simulación interactiva integrada.
@@ -245,7 +245,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* ========================================================================
      SLIDES 2 Y 3: LA ISLA EN TU PANTALLA (fija con la hora)  Y  MODO KARAOKE
      ======================================================================== */
-  const KARAOKE_SLIDE = 2;
+  const KARAOKE_SLIDE = 3;
   const heroIsland = document.getElementById("hero-island");
   const islandToggle = document.getElementById("island-toggle");
   const islandDrawer = document.getElementById("island-drawer");
@@ -760,4 +760,25 @@ document.addEventListener("DOMContentLoaded", () => {
       window.open(waUrl, "_blank", "noopener,noreferrer");
     });
   }
+  /* ========================================================================
+     SLIDE 2: MAPA DE FUNCIONES (toca un icono para ver qué hace)
+     ======================================================================== */
+  const fnTiles = Array.from(document.querySelectorAll(".fn-tile"));
+  const fnDetail = document.getElementById("fn-detail");
+  fnTiles.forEach((tile) => {
+    tile.setAttribute("aria-pressed", String(tile.classList.contains("is-active")));
+    tile.addEventListener("click", () => {
+      fnTiles.forEach((t) => {
+        t.classList.toggle("is-active", t === tile);
+        t.setAttribute("aria-pressed", String(t === tile));
+      });
+      if (fnDetail) {
+        fnDetail.textContent = tile.dataset.desc || "";
+        fnDetail.style.setProperty("--c", tile.style.getPropertyValue("--c"));
+        fnDetail.classList.remove("is-fresh");
+        void fnDetail.offsetWidth;
+        fnDetail.classList.add("is-fresh");
+      }
+    });
+  });
 });

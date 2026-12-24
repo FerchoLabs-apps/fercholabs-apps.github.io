@@ -17,7 +17,7 @@
   <meta property="og:locale" content="es_ES" />
   <meta property="og:site_name" content="Faro · FerchoLabs" />
   <meta property="og:title" content="Faro — La isla dinámica para Windows 10 y 11" />
-  <meta property="og:description" content="OCR local instantáneo, traducción en pantalla, grabación integrada y compañeros animados sin distraerte. Disponible en Microsoft Store." />
+  <meta property="og:description" content="Más de 15 herramientas en una isla para Windows: captura y OCR, traducción, grabación, conversor de archivos, firma de PDF, karaoke y compañeros animados. Prueba gratis 7 días." />
   <meta property="og:url" content="https://fercholabs-apps.github.io/faro/stories/" />
   <meta property="og:image" content="https://fercholabs-apps.github.io/faro/stories/assets/og-icon.jpg?v=5" />
   <meta property="og:image:secure_url" content="https://fercholabs-apps.github.io/faro/stories/assets/og-icon.jpg?v=5" />
@@ -38,7 +38,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=13" />
 </head>
 <body>
   <div class="app-backdrop">
@@ -60,31 +60,34 @@
       <!-- Barra superior de progreso estilo Stories -->
       <header class="story-chrome">
         <nav class="story-progress" aria-label="Progreso de diapositivas">
-          <button class="progress-seg is-active" type="button" data-go="0" aria-label="Ir a portada (1 de 9)" aria-current="step">
+          <button class="progress-seg is-active" type="button" data-go="0" aria-label="Ir a portada (1 de 10)" aria-current="step">
             <span class="progress-fill"></span>
           </button>
-          <button class="progress-seg" type="button" data-go="1" aria-label="Ir a tu pantalla (2 de 9)">
+          <button class="progress-seg" type="button" data-go="1" aria-label="Ir a todas las funciones (2 de 10)">
             <span class="progress-fill"></span>
           </button>
-          <button class="progress-seg" type="button" data-go="2" aria-label="Ir a modo karaoke (3 de 9)">
+          <button class="progress-seg" type="button" data-go="2" aria-label="Ir a tu pantalla (3 de 10)">
             <span class="progress-fill"></span>
           </button>
-          <button class="progress-seg" type="button" data-go="3" aria-label="Ir a funciones clave (4 de 9)">
+          <button class="progress-seg" type="button" data-go="3" aria-label="Ir a modo karaoke (4 de 10)">
             <span class="progress-fill"></span>
           </button>
-          <button class="progress-seg" type="button" data-go="4" aria-label="Ir a compañeros animados (5 de 9)">
+          <button class="progress-seg" type="button" data-go="4" aria-label="Ir a funciones clave (5 de 10)">
             <span class="progress-fill"></span>
           </button>
-          <button class="progress-seg" type="button" data-go="5" aria-label="Ir a por qué Faro (6 de 9)">
+          <button class="progress-seg" type="button" data-go="5" aria-label="Ir a compañeros animados (6 de 10)">
             <span class="progress-fill"></span>
           </button>
-          <button class="progress-seg" type="button" data-go="6" aria-label="Ir a Store o Pro (7 de 9)">
+          <button class="progress-seg" type="button" data-go="6" aria-label="Ir a por qué Faro (7 de 10)">
             <span class="progress-fill"></span>
           </button>
-          <button class="progress-seg" type="button" data-go="7" aria-label="Ir a reseñas (8 de 9)">
+          <button class="progress-seg" type="button" data-go="7" aria-label="Ir a Store o Pro (8 de 10)">
             <span class="progress-fill"></span>
           </button>
-          <button class="progress-seg" type="button" data-go="8" aria-label="Ir a descarga (9 de 9)">
+          <button class="progress-seg" type="button" data-go="8" aria-label="Ir a reseñas (9 de 10)">
+            <span class="progress-fill"></span>
+          </button>
+          <button class="progress-seg" type="button" data-go="9" aria-label="Ir a descarga (10 de 10)">
             <span class="progress-fill"></span>
           </button>
         </nav>
@@ -94,7 +97,7 @@
             <img src="assets/icon.png" alt="" width="20" height="20" />
             <span>Faro</span>
           </div>
-          <span class="slide-counter" id="slide-counter" aria-live="polite">1 / 9</span>
+          <span class="slide-counter" id="slide-counter" aria-live="polite">1 / 10</span>
         </div>
       </header>
 
@@ -175,9 +178,80 @@
           </section>
 
           <!-- ===============================================================
-               SLIDE 2: ASÍ SE VE EN TU PANTALLA (isla fija con la hora y el clima)
+               SLIDE 2: TODO LO QUE HACE FARO (MAPA DE FUNCIONES CON ICONOS)
                =============================================================== -->
-          <section class="slide slide-screen" data-slide="1" aria-hidden="true">
+          <section class="slide slide-map" data-slide="1" aria-hidden="true">
+            <div class="slide-inner map-layout">
+              <div class="slide-head">
+                <h2 class="slide-title">Todo lo que hace Faro</h2>
+                <p class="slide-lead">Más de 15 herramientas en una sola isla. Toca un icono para ver qué hace.</p>
+              </div>
+
+              <ul class="fn-grid" data-interactive aria-label="Funciones de Faro">
+                <li><button class="fn-tile is-active" type="button" style="--c:#ffd580" data-desc="Una cápsula arriba de tu pantalla con todo a mano. Se vuelve translúcida (Modo Fantasma) para no estorbar.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="4" /><circle cx="7.5" cy="12" r="1.6" /><path d="M11 12h6" /></svg></span>
+                  <span class="fn-name">La isla</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#f472b6" data-desc="Controla Spotify, YouTube Music y más desde la isla, con la letra sincronizada tipo karaoke.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13" /><circle cx="6" cy="18" r="3" /><circle cx="18" cy="16" r="3" /></svg></span>
+                  <span class="fn-name">Música y karaoke</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#38bdf8" data-desc="Recorta la pantalla y copia el texto de imágenes, vídeos o PDF bloqueados. Lee códigos QR.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3" /><path d="M8 10h8M8 14h5" /></svg></span>
+                  <span class="fn-name">Captura y texto</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#34d399" data-desc="Traduce una zona de la pantalla o lo que copiaste. Español e inglés funcionan sin internet.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><path d="M5 8l6 6M4 14l6-6 2-3M2 5h12M7 2h1" /><path d="M14 20l4-9 4 9M15.5 17h5" /></svg></span>
+                  <span class="fn-name">Traducción</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#ff6b6b" data-desc="Graba pantalla, cámara o solo voz, con cuenta atrás y pausa. Ideal para tutoriales y clases.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><circle cx="12" cy="12" r="3.5" class="fill" /></svg></span>
+                  <span class="fn-name">Grabación</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#a78bfa" data-desc="PDF a Word o Excel, Office a PDF, une y comprime PDF, convierte imágenes, audio y vídeo.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" /><path d="M14 3v5h5" /><path d="M9 14h6M13 12l2 2-2 2" /></svg></span>
+                  <span class="fn-name">Transformar archivos</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#fbbf24" data-desc="Firma tus PDF con tu certificado .p12 o .pfx, sin subir el documento a ninguna web.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><path d="M15.5 4.5l4 4L9 19H5v-4z" /><path d="M13 7l4 4" /><path d="M4 22h16" /></svg></span>
+                  <span class="fn-name">Firma de PDF</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#22d3ee" data-desc="Pasa un archivo a tu celular escaneando un código QR, por tu misma Wi-Fi, sin cables ni nube.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.2" /><path d="M11 18.5h2" /><path d="M12 7v6M9.5 10.5L12 13l2.5-2.5" /></svg></span>
+                  <span class="fn-name">Al celular</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#fb923c" data-desc="Pomodoro con descansos, minimiza lo que te distrae y te recuerda tomar agua.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8" /><path d="M12 9v4l2.5 2.5M9.5 2.5h5" /></svg></span>
+                  <span class="fn-name">Enfoque</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#fde047" data-desc="Escribe «llamar a mamá mañana a las 9» y listo. También notas rápidas, temporizador y calendario.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9z" /><path d="M10 20a2.2 2.2 0 0 0 4 0" /></svg></span>
+                  <span class="fn-name">Recordatorios y notas</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#60a5fa" data-desc="Historial de todo lo que copias, texto e imágenes, con buscador y copias fijadas.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2" /><path d="M9 2.5h6v3H9zM8.5 11h7M8.5 15h5" /></svg></span>
+                  <span class="fn-name">Portapapeles</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#7dd3fc" data-desc="El clima de tu ciudad junto a la hora, siempre a la vista en la isla.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3" /><path d="M8 2v1.5M2 8h1.5M3.8 3.8l1 1M12.2 3.8l-1 1" /><path d="M9 19h9a3.5 3.5 0 0 0 .3-7 5 5 0 0 0-9.4 1.6A2.8 2.8 0 0 0 9 19z" /></svg></span>
+                  <span class="fn-name">Clima y hora</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#4ade80" data-desc="Notificaciones de Windows en la isla, CPU y memoria, Wi-Fi, Bluetooth y avisos de batería.">
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><path d="M3 13h4l2.5-6 4 11 2.5-5H21" /></svg></span>
+                  <span class="fn-name">Avisos y sistema</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#f9a8d4" data-desc="21 compañeros animados que viven en tu escritorio y reaccionan a tu música y tus pausas.">
+                  <span class="fn-ico"><img src="assets/mascotas/farito.png" alt="" width="26" height="26" /></span>
+                  <span class="fn-name">21 compañeros</span></button></li>
+                <li><button class="fn-tile" type="button" style="--c:#ffd580" data-desc="Faro Pro: mensajes cifrados entre computadoras, por internet o por tu red local, sin crear cuentas.">
+                  <span class="fn-pro">Pro</span>
+                  <span class="fn-ico"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z" /><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" /></svg></span>
+                  <span class="fn-name">Mensajes</span></button></li>
+              </ul>
+
+              <p class="fn-detail" id="fn-detail" aria-live="polite">Una cápsula arriba de tu pantalla con todo a mano. Se vuelve translúcida (Modo Fantasma) para no estorbar.</p>
+
+              <div class="trust-strip" aria-label="Garantías de Faro">
+                <span>Sin cuenta</span>
+                <span class="dot" aria-hidden="true"></span>
+                <span>Sin anuncios</span>
+                <span class="dot" aria-hidden="true"></span>
+                <span>Prueba 7 días</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- ===============================================================
+               SLIDE 3: ASÍ SE VE EN TU PANTALLA (isla fija con la hora y el clima)
+               =============================================================== -->
+          <section class="slide slide-screen" data-slide="2" aria-hidden="true">
             <div class="slide-inner screen-layout">
               <header class="slide-header">
                 <h2 class="slide-title">Así se ve en tu pantalla</h2>
@@ -233,9 +307,9 @@
           </section>
 
           <!-- ===============================================================
-               SLIDE 3: MODO KARAOKE
+               SLIDE 4: MODO KARAOKE
                =============================================================== -->
-          <section class="slide slide-screen slide-karaoke" data-slide="2" aria-hidden="true">
+          <section class="slide slide-screen slide-karaoke" data-slide="3" aria-hidden="true">
             <div class="slide-inner screen-layout">
               <header class="slide-header">
                 <h2 class="slide-title">Modo karaoke</h2>
@@ -346,9 +420,9 @@
           </section>
 
           <!-- ===============================================================
-               SLIDE 4: FUNCIONES CLAVE (INTERACTIVA)
+               SLIDE 5: FUNCIONES CLAVE (INTERACTIVA)
                =============================================================== -->
-          <section class="slide slide-features" data-slide="3" aria-hidden="true">
+          <section class="slide slide-features" data-slide="4" aria-hidden="true">
             <div class="slide-inner">
               <div class="slide-head">
                 <h2 class="slide-title">Todo a un clic, sin cambiar de ventana</h2>
@@ -512,9 +586,9 @@
           </section>
 
           <!-- ===============================================================
-               SLIDE 5: COMPAÑEROS ANIMADOS (INTERACTIVA)
+               SLIDE 6: COMPAÑEROS ANIMADOS (INTERACTIVA)
                =============================================================== -->
-          <section class="slide slide-companions" data-slide="4" aria-hidden="true">
+          <section class="slide slide-companions" data-slide="5" aria-hidden="true">
             <div class="slide-inner">
               <div class="slide-head">
                 <h2 class="slide-title">Tu escritorio, con vida propia</h2>
@@ -598,9 +672,9 @@
           </section>
 
           <!-- ===============================================================
-               SLIDE 6: POR QUÉ FARO
+               SLIDE 7: POR QUÉ FARO
                =============================================================== -->
-          <section class="slide slide-why" data-slide="5" aria-hidden="true">
+          <section class="slide slide-why" data-slide="6" aria-hidden="true">
             <div class="slide-inner">
               <div class="slide-head">
                 <h2 class="slide-title">Diseñada para fluir, no para estorbar</h2>
@@ -661,9 +735,9 @@
           </section>
 
           <!-- ===============================================================
-               SLIDE 7: ¿STORE O PRO?
+               SLIDE 8: ¿STORE O PRO?
                =============================================================== -->
-          <section class="slide slide-editions" data-slide="6" aria-hidden="true">
+          <section class="slide slide-editions" data-slide="7" aria-hidden="true">
             <div class="slide-inner editions-layout">
               <div class="slide-head">
                 <h2 class="slide-title">¿Store o Pro?</h2>
@@ -737,9 +811,9 @@
           </section>
 
           <!-- ===============================================================
-               SLIDE 8: RESEÑAS VERIFICADAS
+               SLIDE 9: RESEÑAS VERIFICADAS
                =============================================================== -->
-          <section class="slide slide-reviews" data-slide="7" aria-hidden="true">
+          <section class="slide slide-reviews" data-slide="8" aria-hidden="true">
             <div class="slide-inner reviews-layout">
               <div class="slide-head">
                 <h2 class="slide-title">Lo que dicen quienes la usan</h2>
@@ -758,9 +832,9 @@
           </section>
 
           <!-- ===============================================================
-               SLIDE 9: LLAMADO A LA ACCIÓN (CTA)
+               SLIDE 10: LLAMADO A LA ACCIÓN (CTA)
                =============================================================== -->
-          <section class="slide slide-cta" data-slide="8" aria-hidden="true">
+          <section class="slide slide-cta" data-slide="9" aria-hidden="true">
             <div class="slide-inner cta-layout">
               <div class="cta-head">
                 <img src="assets/icon.png" alt="Faro" class="cta-logo" width="68" height="68" />
@@ -843,6 +917,6 @@
     </button>
   </div>
 
-  <script src="app.js?v=12"></script>
+  <script src="app.js?v=13"></script>
 </body>
 </html>

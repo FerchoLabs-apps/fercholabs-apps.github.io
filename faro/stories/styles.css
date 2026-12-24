@@ -2386,3 +2386,175 @@ svg {
   font-weight: 700;
   opacity: 0.85;
 }
+
+/* ==========================================================================
+   SLIDE 2: TODO LO QUE HACE FARO (mapa de funciones con iconos)
+   ========================================================================== */
+
+.map-layout {
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.fn-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.fn-tile {
+  --c: var(--accent-amber);
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 70px;
+  padding: 9px 4px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-main);
+  font: inherit;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(10px) scale(0.96);
+  transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.25s ease, transform 0.25s var(--ease-out);
+}
+
+.slide-map.is-active .fn-tile {
+  animation: fn-pop 0.5s var(--ease-out) forwards;
+}
+
+.slide-map.is-active .fn-grid li:nth-child(1) .fn-tile { animation-delay: 0.04s; }
+.slide-map.is-active .fn-grid li:nth-child(2) .fn-tile { animation-delay: 0.08s; }
+.slide-map.is-active .fn-grid li:nth-child(3) .fn-tile { animation-delay: 0.12s; }
+.slide-map.is-active .fn-grid li:nth-child(4) .fn-tile { animation-delay: 0.16s; }
+.slide-map.is-active .fn-grid li:nth-child(5) .fn-tile { animation-delay: 0.2s; }
+.slide-map.is-active .fn-grid li:nth-child(6) .fn-tile { animation-delay: 0.24s; }
+.slide-map.is-active .fn-grid li:nth-child(7) .fn-tile { animation-delay: 0.28s; }
+.slide-map.is-active .fn-grid li:nth-child(8) .fn-tile { animation-delay: 0.32s; }
+.slide-map.is-active .fn-grid li:nth-child(9) .fn-tile { animation-delay: 0.36s; }
+.slide-map.is-active .fn-grid li:nth-child(10) .fn-tile { animation-delay: 0.4s; }
+.slide-map.is-active .fn-grid li:nth-child(11) .fn-tile { animation-delay: 0.44s; }
+.slide-map.is-active .fn-grid li:nth-child(12) .fn-tile { animation-delay: 0.48s; }
+.slide-map.is-active .fn-grid li:nth-child(13) .fn-tile { animation-delay: 0.52s; }
+.slide-map.is-active .fn-grid li:nth-child(14) .fn-tile { animation-delay: 0.56s; }
+.slide-map.is-active .fn-grid li:nth-child(15) .fn-tile { animation-delay: 0.6s; }
+
+@keyframes fn-pop {
+  to { opacity: 1; transform: none; }
+}
+
+.fn-tile:hover {
+  background: var(--surface-hover);
+}
+
+.fn-tile.is-active {
+  border-color: color-mix(in srgb, var(--c) 70%, transparent);
+  background: color-mix(in srgb, var(--c) 14%, var(--surface-strong));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--c) 35%, transparent), 0 6px 22px -8px var(--c);
+}
+
+.fn-ico {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  color: var(--c);
+  background: color-mix(in srgb, var(--c) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--c) 30%, transparent);
+}
+
+.fn-ico svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fn-ico svg .fill {
+  fill: currentColor;
+  stroke: none;
+}
+
+.fn-ico img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.fn-name {
+  font-size: 0.7rem;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: center;
+  color: var(--text-secondary);
+  text-wrap: balance;
+}
+
+.fn-tile.is-active .fn-name {
+  color: var(--text-main);
+}
+
+.fn-pro {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  padding: 1px 5px;
+  border-radius: 999px;
+  background: var(--accent-amber);
+  color: var(--accent-amber-ink);
+  font-size: 0.56rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.fn-detail {
+  --c: var(--accent-amber);
+  margin: 0;
+  min-height: 3.9em;
+  padding: 10px 12px;
+  border-radius: var(--radius-card);
+  border-left: 3px solid var(--c);
+  background: var(--surface);
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--text-secondary);
+}
+
+.fn-detail.is-fresh {
+  animation: fn-fade 0.35s var(--ease-out);
+}
+
+@keyframes fn-fade {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+
+.slide-map .trust-strip {
+  margin-top: auto;
+}
+
+@media (max-height: 690px) {
+  .fn-tile { min-height: 60px; padding: 6px 3px; gap: 4px; }
+  .fn-ico { width: 30px; height: 30px; }
+  .fn-ico svg { width: 18px; height: 18px; }
+  .fn-detail { min-height: 0; font-size: 0.76rem; padding: 8px 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fn-tile { opacity: 1; transform: none; }
+  .slide-map.is-active .fn-tile, .fn-detail.is-fresh { animation: none; }
+}
