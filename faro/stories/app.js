@@ -246,7 +246,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* ========================================================================
      SLIDES 2 Y 3: LA ISLA EN TU PANTALLA (fija con la hora)  Y  MODO KARAOKE
      ======================================================================== */
-  const KARAOKE_SLIDE = 3;
+  const KARAOKE_SLIDE = 2;
   const heroIsland = document.getElementById("hero-island");
   const islandToggle = document.getElementById("island-toggle");
   const islandDrawer = document.getElementById("island-drawer");
